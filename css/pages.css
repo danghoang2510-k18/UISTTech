@@ -609,6 +609,30 @@
   color: transparent;
 }
 
+/* Larger section heading, keeps the default font */
+.heading-xl {
+  font-size: 2rem;
+  line-height: 1.28;
+}
+
+@media (min-width: 640px) {
+  .heading-xl {
+    font-size: 2.75rem;
+  }
+}
+
+/* Green to teal to sky blue */
+.text-gradient-green {
+  display: block; /* always starts on its own line */
+  width: fit-content;
+  margin-inline: auto;
+  padding-bottom: 0.1em; /* keeps the dots under the letters inside the gradient */
+  background: linear-gradient(90deg, #15803d 0%, #0d9488 50%, #0284c7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .values-grid {
   display: grid;
   gap: var(--space-xl);
