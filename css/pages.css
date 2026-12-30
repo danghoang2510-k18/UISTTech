@@ -587,6 +587,28 @@
   color: transparent;
 }
 
+/* Two-tone heading: Space Grotesk, blue to cyan */
+.heading-grotesk {
+  font-family: var(--font-grotesk);
+  font-size: 2rem;
+  line-height: 1.25;
+}
+
+@media (min-width: 640px) {
+  .heading-grotesk {
+    font-size: 2.75rem;
+  }
+}
+
+.text-gradient-brand {
+  display: inline-block;
+  padding-bottom: 0.08em; /* keeps the tails of "y" and "q" inside the gradient */
+  background: linear-gradient(90deg, #0a64ff 0%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .values-grid {
   display: grid;
   gap: var(--space-xl);
