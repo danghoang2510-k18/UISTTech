@@ -1,0 +1,121 @@
+/* ==========================================================================
+   STTech Design Tokens & Variables
+   Pure CSS custom properties extracted from Stitch design system.
+   ========================================================================== */
+
+:root {
+  /* Brand & Accent */
+  --color-brand: #0a64ff;
+  --color-brand-hover: #004bcc;
+  --color-brand-soft: #f0f5ff;
+  --color-on-brand: #ffffff;
+  --color-on-brand-soft: #003ea7;
+  --color-accent-sky: #4d8eff;
+  --color-link: #1d4ed8;
+  --color-secondary: #435ba0;
+
+  /* Dark Palette */
+  --color-night: #0b1120;
+  --color-ink: #141b29;
+  --color-on-night: #f8fafc;
+  --color-on-ink: #ffffff;
+  --color-dark-surface: #1e293b;
+  --color-dark-surface-high: #334155;
+  --color-dark-text-muted: #cbd5e1;
+  --color-dark-outline: #94a3b8;
+  --color-dark-border: #334155;
+  --color-dark-on-primary: #002a77;
+
+  /* Light Palette */
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-low: #f8fafc;
+  --color-surface-muted: #f1f5f9;
+  --color-surface-dim: #e2e8f0;
+  --color-text: #141b29;
+  --color-text-muted: #475569;
+  --color-outline: #64748b;
+  --color-border: #cbd5e1;
+
+  /* Semantic Colors */
+  --color-success: #15803d;
+  --color-success-soft: #f0fdf4;
+  --color-success-bg: #dcfce7;
+  --color-on-success-bg: #166534;
+  --color-success-border: #86efac;
+
+  --color-warning: #b45309;
+  --color-warning-solid: #f59e0b;
+  --color-warning-bg: #fef3c7;
+  --color-on-warning-bg: #92400e;
+
+  --color-info: #0369a1;
+  --color-info-soft: #f0f9ff;
+  --color-info-bg: #e0f2fe;
+  --color-on-info-bg: #075985;
+  --color-info-border: #7dd3fc;
+
+  --color-error: #dc2626;
+  --color-error-soft: #fef2f2;
+
+  /* Action Channels */
+  --color-zalo: #0068ff;
+  --color-phone: #00a859;
+
+  /* Typography */
+  --font-display: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Type Scale */
+  --text-display-lg: 3rem; /* 48px */
+  --text-display-mobile: 2rem; /* 32px */
+  --text-headline-lg: 2.25rem; /* 36px */
+  --text-headline-mobile: 1.625rem; /* 26px */
+  --text-headline-md: 1.375rem; /* 22px */
+  --text-title-lg: 1.125rem; /* 18px */
+  --text-title-md: 0.9375rem; /* 15px */
+  --text-body-lg: 1rem; /* 16px */
+  --text-body-md: 0.875rem; /* 14px */
+  --text-label-lg: 0.875rem; /* 14px */
+  --text-label-sm: 0.75rem; /* 12px */
+  --text-mono-sm: 0.8125rem; /* 13px */
+
+  /* Spacing Scale */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+  --space-3xl: 48px;
+  --space-4xl: 64px;
+
+  /* Layout */
+  --container-max: 1200px;
+  --container-narrow: 1000px;
+  --container-article: 768px;
+  --header-height: 64px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(11, 17, 32, 0.06);
+  --shadow-md: 0 4px 12px rgba(11, 17, 32, 0.08);
+  --shadow-lg: 0 10px 24px rgba(11, 17, 32, 0.12);
+  --shadow-xl: 0 18px 36px rgba(11, 17, 32, 0.16);
+  --shadow-2xl: 0 24px 48px rgba(11, 17, 32, 0.24);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: ease-out;
+  --duration-fast: 150ms;
+  --duration-card: 200ms;
+  --duration-modal: 220ms;
+}

@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết bài viết — STTech</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dbd46f4a0cbb2cb3===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand': '#0A64FF',
+        'on-brand': '#FFFFFF',
+        'brand-soft': '#F0F5FF',
+        'on-brand-soft': '#003EA7',
+        'ink': '#141B29',
+        'on-ink': '#FFFFFF',
+        'night': '#0B1120',
+        'on-night': '#F8FAFC',
+        'accent-sky': '#4D8EFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-soft': '#F0FDF4',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#166534',
+        'success-border': '#86EFAC',
+        'warning': '#B45309',
+        'warning-solid': '#F59E0B',
+        'on-warning': '#FFFFFF',
+        'warning-soft': '#FFFBEB',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'warning-border': '#FCD34D',
+        'info': '#0369A1',
+        'on-info': '#FFFFFF',
+        'info-soft': '#F0F9FF',
+        'info-container': '#E0F2FE',
+        'on-info-container': '#075985',
+        'info-border': '#7DD3FC',
+        'zalo': '#0068FF',
+        'on-zalo': '#FFFFFF',
+        'phone': '#00A859',
+        'on-phone': '#FFFFFF',
+        'link': '#1D4ED8',
+        'light-primary': '#004BCC',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A64FF',
+        'light-on-primary-container': '#F6F5FF',
+        'light-secondary': '#435BA0',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DBE1FF',
+        'light-on-secondary-container': '#00174B',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-soft': '#FEF2F2',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-error-border': '#FCA5A5',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#141B29',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E8F0',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface': '#141B29',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A77',
+        'dark-primary-container': '#0A64FF',
+        'dark-on-primary-container': '#F6F5FF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#0C2B6F',
+        'dark-secondary-container': '#294387',
+        'dark-on-secondary-container': '#DBE1FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#141B29',
+        'dark-surface-dim': '#0B1120',
+        'dark-surface-container-lowest': '#0B1120',
+        'dark-surface-container-low': '#141B29',
+        'dark-surface-container': '#1E293B',
+        'dark-surface-container-high': '#334155',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+        '4xl': '64px',
+      },
+      fontFamily: {
+        'display': ['"Be Vietnam Pro"', 'sans-serif'],
+        'headline': ['"Be Vietnam Pro"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.96px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.64px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.54px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.39px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'modal-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'modal-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'modal-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 border-b border-dark-outline-variant bg-night/95 backdrop-blur-md bg-gradient-to-r from-night via-ink to-dark-on-primary/80">
+    <div class="mx-auto flex h-[64px] w-full max-w-[1200px] items-center justify-between gap-lg px-lg sm:px-xl">
+      <a href="../home/TrangChu.html" class="inline-flex min-h-[44px] items-center">
+        <span class="inline-flex items-center rounded-md bg-light-surface px-md py-xs shadow-sm">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGLlnkp-N9WEoqBhKw79LOkMBbrj0aTRr65SOE7p2IbjmRIe75nCW4Zzg5LRg1deD5PedJ81mXykiWUB75uMxKHoOcnqrI9tZ9TqXCHa-dvOzDRJkHK1mJ5X0Q6h4iGwaKYnfhQ4PShU-bqUzJOFSCAjuHvw_JEWxITSf75mYtMBs8xywdPT7caskf7VH32uSzaG0vFF9Qdljjwoqo7TWT7eEoJDrJQ9hLCYYHI5Cs7TRA3u1n-OjRXsp7" alt="STTech" class="h-[28px] w-auto object-contain" data-stitch-original-src="308e14ba1425a221===../../uploads/image-4c694b.png">
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-xs lg:flex" aria-label="Điều hướng chính">
+        <a href="../home/TrangChu.html" class="inline-flex min-h-[44px] items-center rounded-md px-lg py-sm font-label text-label-lg text-dark-on-surface-variant transition-colors duration-state-change hover:bg-dark-surface-container hover:text-on-night">Trang chủ</a>
+        <a href="../products/SanPham.html" class="inline-flex min-h-[44px] items-center rounded-md px-lg py-sm font-label text-label-lg text-dark-on-surface-variant transition-colors duration-state-change hover:bg-dark-surface-container hover:text-on-night">Sản phẩm</a>
+        <a href="../activities/HoatDongTinTuc.html" aria-current="page" class="inline-flex min-h-[44px] items-center rounded-md bg-brand px-lg py-sm font-label text-label-lg text-on-brand shadow-sm">Hoạt động &amp; Tin tức</a>
+        <a href="../contact/LienHeTuVan.html" class="inline-flex min-h-[44px] items-center rounded-md px-lg py-sm font-label text-label-lg text-dark-on-surface-variant transition-colors duration-state-change hover:bg-dark-surface-container hover:text-on-night">Liên hệ</a>
+        <a href="../privacy/ChinhSachDieuKhoan.html" class="inline-flex min-h-[44px] items-center rounded-md px-lg py-sm font-label text-label-lg text-dark-on-surface-variant transition-colors duration-state-change hover:bg-dark-surface-container hover:text-on-night">Chính sách</a>
+      </nav>
+
+      <div class="flex shrink-0 items-center gap-md">
+        <button type="button" id="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-expanded="false" class="grid size-[44px] place-items-center rounded-md bg-dark-surface-container text-on-night lg:hidden">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Back bar -->
+    <div class="border-b border-light-outline-variant bg-light-background">
+      <div class="mx-auto max-w-3xl px-lg py-lg sm:px-xl">
+        <a href="../activities/HoatDongTinTuc.html" class="inline-flex min-h-[44px] items-center gap-sm rounded-md bg-light-surface-container px-lg py-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Quay lại Hoạt động &amp; Tin tức</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Article Body -->
+    <article class="mx-auto max-w-3xl px-lg py-3xl sm:px-xl">
+      <div class="mb-md flex flex-wrap items-center gap-md font-label text-label-sm text-light-on-surface-variant">
+        <span class="inline-flex items-center rounded-full bg-info-container px-md py-xs text-on-info-container">Văn bản pháp lý</span>
+        <span>15/12/2026 • 4 phút đọc</span>
+        <span class="inline-flex items-center rounded-full bg-light-surface-container px-md py-xs text-light-on-surface-variant">Bài viết minh họa</span>
+      </div>
+
+      <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+        Cập nhật Thông tư 10/2026 về chuẩn hóa dữ liệu chuyển đổi số trong ngành Giáo dục
+      </h1>
+
+      <div class="mt-xl overflow-hidden rounded-lg border border-light-outline-variant bg-night">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4uw4UkqvuDGqrpvvqzEVgsblQculFSixhTB9Z4SXMExQHDk0jQ04p3e-V74lnG3_EP7UEbN4qW_7yljo7Is8GCz40QOT-9cnCaleaWGl98u6XV2nZkdbbLIcum3smPe4gtX8J5W0IN-NUwiSpsrey71lHY5MLm9MNPmawFYVBAztGQq9hwl3AxAVGzi4RFuH1OCtGhUwFjj5eL9srph2F4JNz2Ny12ZXJRDX3rdYsAFUYZ3twGaFZ4ZJVUw" alt="Minh họa văn bản pháp lý chuẩn hóa dữ liệu chuyển đổi số trong ngành Giáo dục" class="h-[240px] w-full object-cover" data-stitch-original-src="1b627367fed14dc3===../../images/news_legal_edtech.jpg">
+      </div>
+
+      <div class="mt-2xl flex flex-col gap-lg font-body text-body-lg text-light-on-surface-variant">
+        <p class="font-title text-title-lg text-light-on-surface">
+          Hướng dẫn Sở/Phòng GD&amp;ĐT và nhà trường rà soát tiêu chí liên thông dữ liệu tuyển sinh, văn bằng và đánh giá chuẩn theo quy định mới.
+        </p>
+        <p>Để đồng bộ cơ sở dữ liệu giáo dục, đơn vị cần rà soát định dạng dữ liệu mở, xác thực định danh điện tử và luồng báo cáo giữa Trường – Phòng – Sở.</p>
+        <p>Các phần mềm cần hỗ trợ xuất dữ liệu chuẩn, ký số chuyên dùng và lưu vết thao tác để phục vụ kiểm tra.</p>
+        <p>Các hệ thống được giới thiệu trong bản mẫu gồm AMS, DMS, TMIS và DTI.</p>
+      </div>
+
+      <!-- CTA Box -->
+      <div class="mt-3xl flex flex-wrap items-center justify-between gap-lg rounded-lg border border-info bg-info-container p-xl text-on-info-container">
+        <div>
+          <h2 class="font-title text-title-lg">Đơn vị bạn cần tư vấn triển khai?</h2>
+          <p class="mt-xs font-body text-body-md">Liên hệ STTech để được hướng dẫn chi tiết theo Thông tư 10/2026.</p>
+        </div>
+        <a href="../contact/LienHeTuVan.html" class="inline-flex min-h-[44px] items-center rounded-md bg-brand px-lg py-sm font-label text-label-lg text-on-brand hover:bg-light-primary">Tư vấn miễn phí</a>
+      </div>
+    </article>
+
+    <!-- Related Articles -->
+    <section class="border-t border-light-outline-variant bg-light-background py-3xl">
+      <div class="mx-auto max-w-3xl px-lg sm:px-xl">
+        <h2 class="mb-lg font-headline text-headline-md text-light-on-surface">Văn bản &amp; Tin tức liên quan</h2>
+        <div class="grid gap-lg sm:grid-cols-2">
+          <a href="../article/ChiTietBaiViet.html" class="rounded-lg border border-light-outline-variant bg-light-surface p-lg transition-colors duration-card-hover hover:border-accent-sky">
+            <div class="mb-xs font-label text-label-sm text-light-primary">Thông báo vận hành • 26/12/2026</div>
+            <h3 class="font-title text-title-md text-light-on-surface">Thông báo lịch nghỉ lễ &amp; Hotline kỹ thuật trực chiến 24/7 dịp Tết Dương lịch 2027</h3>
+          </a>
+          <a href="../article/ChiTietBaiViet.html" class="rounded-lg border border-light-outline-variant bg-light-surface p-lg transition-colors duration-card-hover hover:border-accent-sky">
+            <div class="mb-xs font-label text-label-sm text-light-primary">Triển khai thực tế • 08/12/2026</div>
+            <h3 class="font-title text-title-md text-light-on-surface">Tập huấn chuyển đổi số &amp; cấp văn bằng mã QR cho hơn 120 trường học tại Phòng GD&amp;ĐT</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-auto border-t border-dark-outline-variant bg-ink text-dark-on-surface-variant bg-gradient-to-br from-night via-ink to-dark-surface-container">
+    <div class="mx-auto w-full max-w-[1200px] px-lg pt-3xl pb-4xl sm:px-xl">
+      <div class="grid gap-2xl md:grid-cols-12">
+        <div class="flex flex-col items-start gap-lg md:col-span-5">
+          <a href="../home/TrangChu.html" class="inline-flex min-h-[44px] items-center gap-md">
+            <span class="inline-flex items-center rounded-sm bg-light-surface px-md py-xs">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGLlnkp-N9WEoqBhKw79LOkMBbrj0aTRr65SOE7p2IbjmRIe75nCW4Zzg5LRg1deD5PedJ81mXykiWUB75uMxKHoOcnqrI9tZ9TqXCHa-dvOzDRJkHK1mJ5X0Q6h4iGwaKYnfhQ4PShU-bqUzJOFSCAjuHvw_JEWxITSf75mYtMBs8xywdPT7caskf7VH32uSzaG0vFF9Qdljjwoqo7TWT7eEoJDrJQ9hLCYYHI5Cs7TRA3u1n-OjRXsp7" alt="STTech" class="h-[28px] w-auto object-contain" data-stitch-original-src="308e14ba1425a221===../../uploads/image-4c694b.png">
+            </span>
+            <span class="font-body text-body-md text-dark-on-surface-variant">Công ty Cổ phần Đầu tư Công nghệ ST</span>
+          </a>
+          <p class="max-w-md font-body text-body-md">Chuyên phát triển hệ sinh thái phần mềm quản lý giáo dục, nhân sự và chuyển đổi số cho Sở/Phòng GD&amp;ĐT, trường học và cơ quan Nhà nước trên toàn quốc.</p>
+          <div class="inline-flex items-center gap-sm rounded-sm bg-dark-surface-container px-md py-xs font-label text-label-sm text-on-ink">
+            <span class="material-symbols-outlined text-[16px] text-success-container" aria-hidden="true">verified_user</span>
+            <span>Đạt chuẩn Thông tư Bộ GD&amp;ĐT &amp; An toàn dữ liệu</span>
+          </div>
+        </div>
+
+        <div class="md:col-span-3">
+          <h2 class="mb-sm font-label text-label-sm uppercase tracking-wider text-dark-outline">Điều hướng nhanh</h2>
+          <ul class="flex flex-col">
+            <li><a href="../products/SanPham.html" class="inline-flex min-h-[44px] items-center font-body text-body-md hover:text-on-ink">Sản phẩm</a></li>
+            <li><a href="../activities/HoatDongTinTuc.html" class="inline-flex min-h-[44px] items-center font-body text-body-md hover:text-on-ink">Hoạt động &amp; Tin tức</a></li>
+            <li><a href="../activities/HoatDongTinTuc.html#tuyen-dung" class="inline-flex min-h-[44px] items-center font-body text-body-md hover:text-on-ink">Tuyển dụng</a></li>
+            <li><a href="../privacy/ChinhSachDieuKhoan.html" class="inline-flex min-h-[44px] items-center font-body text-body-md hover:text-on-ink">Chính sách &amp; Điều khoản</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4">
+          <h2 class="mb-md font-label text-label-sm uppercase tracking-wider text-dark-outline">Thông tin liên hệ</h2>
+          <ul class="flex flex-col gap-sm font-body text-body-md">
+            <li class="flex items-start gap-sm">
+              <span class="material-symbols-outlined mt-xs text-[18px] text-accent-sky" aria-hidden="true">location_on</span>
+              <span>Khu Công nghệ phần mềm ĐHQG TP.HCM, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí Minh</span>
+            </li>
+            <li class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[18px] text-success-container" aria-hidden="true">call</span>
+              <span><strong class="text-on-ink">Hotline:</strong> 028 7300 6868</span>
+            </li>
+            <li class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[18px] text-accent-sky" aria-hidden="true">mail</span>
+              <span>contact@sttech.vn</span>
+            </li>
+            <li class="flex items-center gap-sm">
+              <span class="material-symbols-outlined text-[18px] text-accent-sky" aria-hidden="true">forum</span>
+              <span><strong class="text-on-ink">Zalo OA:</strong> STTech Hỗ trợ Giáo dục</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-2xl flex flex-wrap items-center justify-between gap-md border-t border-dark-outline-variant pt-lg font-body text-body-md text-dark-outline">
+        <p>© 2026 Công ty Cổ phần Đầu tư Công nghệ ST (STTech). Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Actions -->
+  <div class="fixed right-lg bottom-lg z-30 flex flex-col items-center gap-md">
+    <a href="../contact/LienHeTuVan.html" title="Tư vấn miễn phí" aria-label="Tư vấn miễn phí" class="grid size-[48px] place-items-center rounded-full bg-brand text-on-brand shadow-lg transition-transform duration-state-change hover:scale-105">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">support_agent</span>
+    </a>
+    <a href="tel:+842873006868" title="Gọi tư vấn miễn phí 028 7300 6868" aria-label="Gọi tư vấn miễn phí 028 7300 6868" class="grid size-[48px] place-items-center rounded-full bg-phone text-on-phone shadow-lg transition-transform duration-state-change hover:scale-105">
+      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">call</span>
+    </a>
+    <a href="../contact/LienHeTuVan.html" title="Nhắn Zalo OA STTech Hỗ trợ Giáo dục" aria-label="Nhắn Zalo OA STTech Hỗ trợ Giáo dục" class="grid size-[48px] place-items-center rounded-full bg-zalo text-on-zalo shadow-lg transition-transform duration-state-change hover:scale-105">
+      <svg viewBox="0 0 24 24" class="size-[24px]" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.03 2 11c0 2.74 1.38 5.2 3.55 6.85L4.5 21.5l4.02-1.85C9.62 19.88 10.79 20 12 20c5.52 0 10-4.03 10-9s-4.48-9-10-9zm4.25 11.75h-5.5a.75.75 0 0 1-.6-1.2l3.82-5.05H10.5a.75.75 0 0 1 0-1.5h5a.75.75 0 0 1 .6 1.2l-3.82 5.05h3.97a.75.75 0 0 1 0 1.5z"></path></svg>
+    </a>
+  </div>
+
+
+</body></html>
