@@ -13,14 +13,6 @@ npm run dev
 
 Trang tự mở tại http://localhost:3000. Nhấn `Ctrl + C` để dừng.
 
-## Tải ảnh về máy (chỉ cần một lần)
-
-```powershell
-powershell -ExecutionPolicy Bypass -File .\tai-anh.ps1
-```
-
-Script lưu ảnh vào `assets/` rồi tự sửa link ảnh trong các file HTML và JS.
-
 ## Đóng gói để đưa lên hosting
 
 ```bash

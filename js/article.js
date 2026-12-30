@@ -10,7 +10,14 @@ document.addEventListener('DOMContentLoaded', function () {
   var requestedId = params.get('id');
   var article = articles.find(function (item) {
     return item.id === requestedId;
-  }) || articles[0];
+  });
+
+  // Có id trên URL nhưng không có bài viết tương ứng: chuyển sang trang 404
+  if (!article && requestedId) {
+    window.location.replace('./404.html');
+    return;
+  }
+  article = article || articles[0];
 
   var catEl = document.getElementById('article-category');
   var metaEl = document.getElementById('article-meta');

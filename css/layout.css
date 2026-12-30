@@ -36,6 +36,8 @@
 .brand-logo-box {
   display: inline-flex;
   align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
   padding: var(--space-xs) var(--space-md);
   border-radius: var(--radius-md);
   background-color: var(--color-surface);
@@ -44,6 +46,14 @@
 
 .brand-logo-box--sm {
   border-radius: var(--radius-sm);
+}
+
+.brand-logo-text {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-text);
 }
 
 .brand-logo {

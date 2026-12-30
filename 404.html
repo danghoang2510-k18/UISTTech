@@ -4,6 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Không tìm thấy trang (404) — STTech</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <script>
+    // Trang 404 có thể hiện ở URL nhiều cấp (vd: /abc/xyz), nên phải chỉ rõ thư mục gốc để CSS, JS và link không bị hỏng.
+    (function () {
+      if (!/^https?:$/.test(location.protocol) || /\/404(\.html)?$/.test(location.pathname)) return;
+      var root = '/';
+      // GitHub Pages đặt website trong thư mục trùng tên repo
+      if (/\.github\.io$/.test(location.hostname)) root += location.pathname.split('/')[1] + '/';
+      var base = document.createElement('base');
+      base.href = root;
+      document.head.appendChild(base);
+    })();
+  </script>
   <meta name="description" content="Trang bạn tìm kiếm không tồn tại trên hệ thống STTech." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,12 +34,8 @@
     <div class="container site-header__inner">
       <a href="./index.html" class="brand-link">
         <span class="brand-logo-box">
-          <img
-            src="https://lh3.googleusercontent.com/aida/ALJJyrAGLlnkp-N9WEoqBhKw79LOkMBbrj0aTRr65SOE7p2IbjmRIe75nCW4Zzg5LRg1deD5PedJ81mXykiWUB75uMxKHoOcnqrI9tZ9TqXCHa-dvOzDRJkHK1mJ5X0Q6h4iGwaKYnfhQ4PShU-bqUzJOFSCAjuHvw_JEWxITSf75mYtMBs8xywdPT7caskf7VH32uSzaG0vFF9Qdljjwoqo7TWT7eEoJDrJQ9hLCYYHI5Cs7TRA3u1n-OjRXsp7"
-            alt="STTech"
-            class="brand-logo"
-            referrerpolicy="no-referrer"
-          />
+          <img src="./assets/logo-sttech.png" alt="" class="brand-logo" width="337" height="409" />
+          <span class="brand-logo-text">STTech</span>
         </span>
       </a>
 
@@ -161,12 +170,8 @@
         <div class="footer-brand">
           <a href="./index.html" class="footer-brand__link">
             <span class="brand-logo-box brand-logo-box--sm">
-              <img
-                src="https://lh3.googleusercontent.com/aida/ALJJyrAGLlnkp-N9WEoqBhKw79LOkMBbrj0aTRr65SOE7p2IbjmRIe75nCW4Zzg5LRg1deD5PedJ81mXykiWUB75uMxKHoOcnqrI9tZ9TqXCHa-dvOzDRJkHK1mJ5X0Q6h4iGwaKYnfhQ4PShU-bqUzJOFSCAjuHvw_JEWxITSf75mYtMBs8xywdPT7caskf7VH32uSzaG0vFF9Qdljjwoqo7TWT7eEoJDrJQ9hLCYYHI5Cs7TRA3u1n-OjRXsp7"
-                alt="STTech"
-                class="brand-logo"
-                referrerpolicy="no-referrer"
-              />
+              <img src="./assets/logo-sttech.png" alt="" class="brand-logo" width="337" height="409" />
+              <span class="brand-logo-text">STTech</span>
             </span>
             <span class="footer-brand__name">Công ty Cổ phần Đầu tư Công nghệ ST</span>
           </a>

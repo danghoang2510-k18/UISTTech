@@ -30,7 +30,7 @@ window.STTechData = {
       summary:
         'Hướng dẫn Sở/Phòng GD&ĐT và nhà trường rà soát tiêu chí liên thông dữ liệu tuyển sinh, văn bằng và đánh giá chuẩn theo quy định mới.',
       image:
-        'https://lh3.googleusercontent.com/aida/ALJJyrD4uw4UkqvuDGqrpvvqzEVgsblQculFSixhTB9Z4SXMExQHDk0jQ04p3e-V74lnG3_EP7UEbN4qW_7yljo7Is8GCz40QOT-9cnCaleaWGl98u6XV2nZkdbbLIcum3smPe4gtX8J5W0IN-NUwiSpsrey71lHY5MLm9MNPmawFYVBAztGQq9hwl3AxAVGzi4RFuH1OCtGhUwFjj5eL9srph2F4JNz2Ny12ZXJRDX3rdYsAFUYZ3twGaFZ4ZJVUw',
+        './assets/tin-thong-tu.jpg',
       imageAlt: 'Minh họa văn bản pháp lý chuẩn hóa dữ liệu chuyển đổi số trong ngành Giáo dục',
       paragraphs: [
         'Để đồng bộ cơ sở dữ liệu giáo dục, đơn vị cần rà soát định dạng dữ liệu mở, xác thực định danh điện tử và luồng báo cáo giữa Trường – Phòng – Sở.',
@@ -50,7 +50,7 @@ window.STTechData = {
       summary:
         'STTech duy trì đội ngũ trực kỹ thuật qua Hotline 028 7300 6868 và Zalo OA nhằm đảm bảo hệ thống vận hành thông suốt.',
       image:
-        'https://lh3.googleusercontent.com/aida/ALJJyrDc6EI2QFKxaW6vZv32d2wI4xESDwAeFtexsWNkxShLTFNH7GGiFD39M9RtG-pklNZXcFv4rlGA6J105dvWlyFmXTiK8DPRe-3RvXXYvjW9CPQ6lLDtQXSGdZSU4vtCYwhxJgwYR3DuLvQ8kAdjv2od55inNxwaF64Ct7L3rTFQ3EDotdYWjeYxMT3QNE09mNYzcvx-FuzN7UqdBQu1kc7sSc6c7PNswqNqGezJH4t2aFjY2l8ZnxcUfF0',
+        './assets/tin-lich-nghi-le.jpg',
       imageAlt: 'Minh họa đội ngũ hỗ trợ kỹ thuật 24/7 STTech',
       paragraphs: [
         'Trong kỳ nghỉ Tết Dương lịch 2027, toàn bộ hệ thống máy chủ AMS, DMS, TMIS, CBVC, DTI và EDIS tiếp tục vận hành liên tục 24/7 với cơ chế giám sát tự động.',
@@ -70,7 +70,7 @@ window.STTechData = {
       summary:
         'Hơn 12.480 văn bằng điện tử đã được cấp phát, giúp rút ngắn thời gian xử lý hồ sơ và tra cứu xác thực.',
       image:
-        'https://lh3.googleusercontent.com/aida/ALJJyrA2wosJ6GW4Pm_hxpnqu0CYIgU3U8Dkz5fMyV-vPcPTrx7wGV6xzXEz5yHiUb7qc9hr3yzfpO5ud-zxXAuOvk7dIy9OOJy3A8y9Ud-xwz_TilvO8xemIFO2sni4OUTWRb5lhIHqqqW34P03Gw67GHjUR4U5FwucVh1oLvQkmgWaabmwuzQCwg4K31WZciohvRKUg5Yf9jS_SThONeBQMiFn7xnA9x20LSBxEmd_oTzmAR7QRKdqygCrPDVH',
+        './assets/tin-tap-huan.jpg',
       imageAlt: 'Minh họa tập huấn chuyển đổi số và cấp văn bằng mã QR cho trường học',
       paragraphs: [
         'Buổi tập huấn chuyên đề giúp cán bộ phụ trách văn bằng và giáo viên nắm vững quy trình đồng bộ dữ liệu học sinh từ trường lên Phòng GD&ĐT.',
