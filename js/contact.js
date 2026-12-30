@@ -2,6 +2,15 @@
    Contact Page: Query Param Pre-fill, Form Validation, Modal & Copy Address
    ========================================================================== */
 
+// Số điện thoại Việt Nam: bắt đầu bằng 0 hoặc +84, theo sau là
+//  - di động: đầu 3, 5, 7, 8, 9 và 8 chữ số (vd: 0912 345 678, +84 912 345 678)
+//  - máy bàn: đầu 2 và 9 chữ số (vd: 028 7300 6868)
+// Cho phép dấu cách, dấu chấm, gạch ngang và ngoặc đơn khi nhập.
+function isVietnamesePhone(value) {
+  var phone = value.replace(/[\s.\-()]/g, '');
+  return /^(0|\+84)([35789]\d{8}|2\d{9})$/.test(phone);
+}
+
 document.addEventListener('DOMContentLoaded', function () {
   // 1. Pre-fill product from URL query (?product=AMS)
   var params = new URLSearchParams(window.location.search);
@@ -50,7 +59,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var errOrg = document.getElementById('err-org');
 
       var validName = name.length >= 2;
-      var validPhone = /^\d{9,14}$/.test(phone.replace(/\D/g, ''));
+      var validPhone = isVietnamesePhone(phone);
       var validOrg = org.length >= 2;
 
       errName.hidden = validName;

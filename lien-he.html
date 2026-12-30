@@ -1,265 +1,479 @@
 <!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Liên hệ &amp; Tư vấn — STTech</title>
-  <link rel="icon" type="image/png" href="./assets/favicon.png" />
-  <meta name="description" content="Đặt lịch trình diễn (Demo) và nhận tư vấn lộ trình chuyển đổi số giáo dục cùng đội ngũ chuyên gia STTech." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/variables.css" />
-  <link rel="stylesheet" href="./css/base.css" />
-  <link rel="stylesheet" href="./css/layout.css" />
-  <link rel="stylesheet" href="./css/pages.css" />
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liên hệ &amp; Tư vấn — STTech</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <meta
+      name="description"
+      content="Đặt lịch trình diễn (Demo) và nhận tư vấn lộ trình chuyển đổi số giáo dục cùng đội ngũ chuyên gia STTech."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="./index.html" class="brand-link">
+          <span class="brand-logo-box">
+            <img
+              src="./assets/logo-sttech.png"
+              alt=""
+              class="brand-logo"
+              width="337"
+              height="409"
+            />
+            <span class="brand-logo-text">STTech</span>
+          </span>
+        </a>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a href="./index.html" class="brand-link">
-        <span class="brand-logo-box">
-          <img src="./assets/logo-sttech.png" alt="" class="brand-logo" width="337" height="409" />
-          <span class="brand-logo-text">STTech</span>
-        </span>
-      </a>
+        <nav class="site-nav" aria-label="Điều hướng chính">
+          <a href="./index.html" class="nav-link">Trang chủ</a>
+          <a href="./san-pham.html" class="nav-link">Sản phẩm</a>
+          <a href="./hoat-dong.html" class="nav-link"
+            >Hoạt động &amp; Tin tức</a
+          >
+          <a
+            href="./lien-he.html"
+            aria-current="page"
+            class="nav-link is-active"
+            >Liên hệ</a
+          >
+          <a href="./chinh-sach.html" class="nav-link">Chính sách</a>
+        </nav>
 
-      <nav class="site-nav" aria-label="Điều hướng chính">
-        <a href="./index.html" class="nav-link">Trang chủ</a>
-        <a href="./san-pham.html" class="nav-link">Sản phẩm</a>
-        <a href="./hoat-dong.html" class="nav-link">Hoạt động &amp; Tin tức</a>
-        <a href="./lien-he.html" aria-current="page" class="nav-link is-active">Liên hệ</a>
-        <a href="./chinh-sach.html" class="nav-link">Chính sách</a>
-      </nav>
-
-      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-expanded="false">
-        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-      </button>
-    </div>
-  </header>
-
-  <main>
-    <!-- Page Hero -->
-    <section class="page-hero page-hero--solid">
-      <div class="container">
-        <h1 class="heading-display">Liên hệ &amp; Tư vấn</h1>
-        <p class="body-lg page-hero__desc">Để lại thông tin đơn vị để đội ngũ chuyên gia STTech đặt lịch trình diễn (Demo) trực tiếp và gửi báo giá chi tiết.</p>
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-label="Mở menu điều hướng"
+          aria-expanded="false"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
       </div>
-    </section>
+    </header>
 
-    <section class="section-block section-block--md section-block--no-border">
-      <div class="container contact-grid">
-        <!-- Consultation Form -->
-        <div class="surface-card surface-card--lg">
-          <h2 class="heading-md mb-lg">Gửi yêu cầu tư vấn / Demo</h2>
-          <p id="selected-product-banner" class="info-banner" hidden></p>
-
-          <form id="consult-form" class="form-stack" novalidate>
-            <p class="body-md text-muted">Bản mô phỏng — biểu mẫu chỉ kiểm tra dữ liệu, không gửi thông tin.</p>
-
-            <div class="form-grid form-grid--2">
-              <label class="field">
-                <span class="field__label">Họ và tên <span class="field__req">*</span></span>
-                <input id="f-name" type="text" required class="field__input" placeholder="Nguyễn Văn A" />
-                <span id="err-name" class="field__error" hidden>Vui lòng nhập họ và tên (tối thiểu 2 ký tự).</span>
-              </label>
-
-              <label class="field">
-                <span class="field__label">Số điện thoại <span class="field__req">*</span></span>
-                <input id="f-phone" type="tel" required class="field__input" placeholder="09xx xxx xxx" />
-                <span id="err-phone" class="field__error" hidden>Số điện thoại phải có 9–14 chữ số.</span>
-              </label>
-
-              <label class="field">
-                <span class="field__label">Đơn vị / Trường học / Phòng GD <span class="field__req">*</span></span>
-                <input id="f-org" type="text" required class="field__input" placeholder="VD: Phòng GD&amp;ĐT TP. Thủ Đức" />
-                <span id="err-org" class="field__error" hidden>Vui lòng nhập tên đơn vị / trường học.</span>
-              </label>
-
-              <label class="field">
-                <span class="field__label text-muted">Mã tham chiếu (Tự động)</span>
-                <input type="text" disabled value="STTECH-2026-WEB" class="field__input" />
-              </label>
-            </div>
-
-            <label class="field">
-              <span class="field__label">Sản phẩm quan tâm</span>
-              <select id="f-product" class="field__input">
-                <option value="">-- Chọn sản phẩm --</option>
-                <option>AMS</option>
-                <option>DMS</option>
-                <option>TMIS</option>
-                <option>CBVC</option>
-                <option>DTI</option>
-                <option>EDIS</option>
-                <option>EBook / LMS</option>
-                <option>EMS</option>
-                <option>Tư vấn tổng thể hệ sinh thái</option>
-              </select>
-            </label>
-
-            <label class="field">
-              <span class="field__label">Nội dung nhu cầu</span>
-              <textarea rows="3" class="field__input" placeholder="Mô tả quy mô đơn vị hoặc thời gian thuận tiện để STTech trình diễn Demo..."></textarea>
-            </label>
-
-            <div>
-              <button type="submit" class="btn btn--primary btn--rect">Gửi yêu cầu tư vấn</button>
-            </div>
-          </form>
+    <main>
+      <!-- Page Hero -->
+      <section class="page-hero page-hero--solid">
+        <div class="container">
+          <h1 class="heading-display">Liên hệ &amp; Tư vấn</h1>
+          <p class="body-lg page-hero__desc">
+            Để lại thông tin đơn vị để đội ngũ chuyên gia STTech đặt lịch trình
+            diễn (Demo) trực tiếp và gửi báo giá chi tiết.
+          </p>
         </div>
+      </section>
 
-        <!-- Direct Contact & Location -->
-        <div class="stack-xl">
-          <div class="surface-card stack-lg">
-            <h2 class="heading-md">Thông tin liên hệ trực tiếp</h2>
-            <ul class="contact-list">
+      <section class="section-block section-block--md section-block--no-border">
+        <div class="container contact-grid">
+          <!-- Consultation Form -->
+          <div class="surface-card surface-card--lg">
+            <h2 class="heading-md mb-lg">Gửi yêu cầu tư vấn / Demo</h2>
+            <p id="selected-product-banner" class="info-banner" hidden></p>
+
+            <form id="consult-form" class="form-stack" novalidate>
+              <p class="body-md text-muted">
+                Bản mô phỏng — biểu mẫu chỉ kiểm tra dữ liệu, không gửi thông
+                tin.
+              </p>
+
+              <div class="form-grid form-grid--2">
+                <label class="field">
+                  <span class="field__label"
+                    >Họ và tên <span class="field__req">*</span></span
+                  >
+                  <input
+                    id="f-name"
+                    type="text"
+                    required
+                    class="field__input"
+                    placeholder="Nguyễn Văn A"
+                  />
+                  <span id="err-name" class="field__error" hidden
+                    >Vui lòng nhập họ và tên (tối thiểu 2 ký tự).</span
+                  >
+                </label>
+
+                <label class="field">
+                  <span class="field__label"
+                    >Số điện thoại <span class="field__req">*</span></span
+                  >
+                  <input
+                    id="f-phone"
+                    type="tel"
+                    required
+                    class="field__input"
+                    placeholder="09xx xxx xxx"
+                  />
+                  <span id="err-phone" class="field__error" hidden
+                    >Số điện thoại không hợp lệ. Di động phải có đầu 03, 05, 07,
+                    08, 09 (hoặc +84 thay số 0) và đủ 10 số, ví dụ 0912 345
+                    678.</span
+                  >
+                </label>
+
+                <label class="field">
+                  <span class="field__label"
+                    >Đơn vị / Trường học / Phòng GD
+                    <span class="field__req">*</span></span
+                  >
+                  <input
+                    id="f-org"
+                    type="text"
+                    required
+                    class="field__input"
+                    placeholder="VD: Phòng GD&amp;ĐT TP. Thủ Đức"
+                  />
+                  <span id="err-org" class="field__error" hidden
+                    >Vui lòng nhập tên đơn vị / trường học.</span
+                  >
+                </label>
+
+                <label class="field">
+                  <span class="field__label text-muted"
+                    >Mã tham chiếu (Tự động)</span
+                  >
+                  <input
+                    type="text"
+                    disabled
+                    value="STTECH-2026-WEB"
+                    class="field__input"
+                  />
+                </label>
+              </div>
+
+              <label class="field">
+                <span class="field__label">Sản phẩm quan tâm</span>
+                <select id="f-product" class="field__input">
+                  <option value="">-- Chọn sản phẩm --</option>
+                  <option>AMS</option>
+                  <option>DMS</option>
+                  <option>TMIS</option>
+                  <option>CBVC</option>
+                  <option>DTI</option>
+                  <option>EDIS</option>
+                  <option>EBook / LMS</option>
+                  <option>EMS</option>
+                  <option>Tư vấn tổng thể hệ sinh thái</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span class="field__label">Nội dung nhu cầu</span>
+                <textarea
+                  rows="3"
+                  class="field__input"
+                  placeholder="Mô tả quy mô đơn vị hoặc thời gian thuận tiện để STTech trình diễn Demo..."
+                ></textarea>
+              </label>
+
+              <div>
+                <button type="submit" class="btn btn--primary btn--rect">
+                  Gửi yêu cầu tư vấn
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Direct Contact & Location -->
+          <div class="stack-xl">
+            <div class="surface-card stack-lg">
+              <h2 class="heading-md">Thông tin liên hệ trực tiếp</h2>
+              <ul class="contact-list">
+                <li>
+                  <span
+                    class="material-symbols-outlined text-sky"
+                    style="font-size: 18px; margin-top: 2px"
+                    aria-hidden="true"
+                    >location_on</span
+                  >
+                  <span
+                    ><strong>Văn phòng chính:</strong> Khu Công nghệ phần mềm
+                    ĐHQG TP.HCM, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí
+                    Minh</span
+                  >
+                </li>
+                <li>
+                  <span
+                    class="material-symbols-outlined text-success"
+                    style="font-size: 18px; margin-top: 2px"
+                    aria-hidden="true"
+                    >call</span
+                  >
+                  <span><strong>Hotline:</strong> 028 7300 6868</span>
+                </li>
+                <li>
+                  <span
+                    class="material-symbols-outlined text-sky"
+                    style="font-size: 18px; margin-top: 2px"
+                    aria-hidden="true"
+                    >mail</span
+                  >
+                  <span><strong>Email:</strong> contact@sttech.vn</span>
+                </li>
+                <li>
+                  <span
+                    class="material-symbols-outlined text-sky"
+                    style="font-size: 18px; margin-top: 2px"
+                    aria-hidden="true"
+                    >forum</span
+                  >
+                  <span><strong>Zalo OA:</strong> STTech Hỗ trợ Giáo dục</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="location-card">
+              <span
+                class="material-symbols-outlined location-card__icon"
+                aria-hidden="true"
+                >map</span
+              >
+              <span class="badge badge--dark badge--tag"
+                >ITP — ĐHQG TP.HCM</span
+              >
+              <h3 class="title-lg mt-md">
+                Khu Công nghệ phần mềm, TP. Thủ Đức
+              </h3>
+              <p
+                class="body-md mt-xs"
+                style="color: var(--color-dark-text-muted)"
+              >
+                Thuận tiện kết nối với Sở/Phòng GD&amp;ĐT khu vực TP.HCM và các
+                tỉnh phía Nam.
+              </p>
+              <button
+                type="button"
+                id="copy-address-btn"
+                class="btn btn--outline-dark btn--rect btn--sm mt-lg"
+              >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 18px"
+                  aria-hidden="true"
+                  >content_copy</span
+                >
+                <span>Sao chép địa chỉ</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Result Modal -->
+    <div id="result-modal" class="modal-backdrop" hidden>
+      <div class="modal-card modal-card--sm">
+        <div class="modal-success-icon">
+          <span
+            class="material-symbols-outlined"
+            style="font-size: 32px"
+            aria-hidden="true"
+            >check_circle</span
+          >
+        </div>
+        <h2 class="heading-md">Gửi yêu cầu tư vấn thành công</h2>
+        <p id="result-text" class="body-md text-muted mt-sm"></p>
+        <button
+          type="button"
+          id="result-close"
+          class="btn btn--primary btn--rect btn--full mt-xl"
+        >
+          Đóng thông báo
+        </button>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast toast--success" role="status" hidden></div>
+
+    <!-- Footer -->
+    <footer class="site-footer site-footer--gradient">
+      <div class="container site-footer__inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" class="footer-brand__link">
+              <span class="brand-logo-box brand-logo-box--sm">
+                <img
+                  src="./assets/logo-sttech.png"
+                  alt=""
+                  class="brand-logo"
+                  width="337"
+                  height="409"
+                />
+                <span class="brand-logo-text">STTech</span>
+              </span>
+              <span class="footer-brand__name"
+                >Công ty Cổ phần Đầu tư Công nghệ ST</span
+              >
+            </a>
+            <p class="footer-brand__desc">
+              Chuyên phát triển hệ sinh thái phần mềm quản lý giáo dục, nhân sự
+              và chuyển đổi số cho Sở/Phòng GD&amp;ĐT, trường học và cơ quan Nhà
+              nước trên toàn quốc.
+            </p>
+            <div class="footer-cert">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >verified_user</span
+              >
+              <span>Đạt chuẩn Thông tư Bộ GD&amp;ĐT &amp; An toàn dữ liệu</span>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Điều hướng nhanh</h2>
+            <ul class="footer-links">
+              <li><a href="./san-pham.html">Sản phẩm</a></li>
+              <li><a href="./hoat-dong.html">Hoạt động &amp; Tin tức</a></li>
+              <li><a href="./hoat-dong.html#tuyen-dung">Tuyển dụng</a></li>
               <li>
-                <span class="material-symbols-outlined text-sky" style="font-size:18px; margin-top:2px" aria-hidden="true">location_on</span>
-                <span><strong>Văn phòng chính:</strong> Khu Công nghệ phần mềm ĐHQG TP.HCM, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí Minh</span>
-              </li>
-              <li>
-                <span class="material-symbols-outlined text-success" style="font-size:18px; margin-top:2px" aria-hidden="true">call</span>
-                <span><strong>Hotline:</strong> 028 7300 6868</span>
-              </li>
-              <li>
-                <span class="material-symbols-outlined text-sky" style="font-size:18px; margin-top:2px" aria-hidden="true">mail</span>
-                <span><strong>Email:</strong> contact@sttech.vn</span>
-              </li>
-              <li>
-                <span class="material-symbols-outlined text-sky" style="font-size:18px; margin-top:2px" aria-hidden="true">forum</span>
-                <span><strong>Zalo OA:</strong> STTech Hỗ trợ Giáo dục</span>
+                <a href="./chinh-sach.html">Chính sách &amp; Điều khoản</a>
               </li>
             </ul>
           </div>
 
-          <div class="location-card">
-            <span class="material-symbols-outlined location-card__icon" aria-hidden="true">map</span>
-            <span class="badge badge--dark badge--tag">ITP — ĐHQG TP.HCM</span>
-            <h3 class="title-lg mt-md">Khu Công nghệ phần mềm, TP. Thủ Đức</h3>
-            <p class="body-md mt-xs" style="color:var(--color-dark-text-muted)">Thuận tiện kết nối với Sở/Phòng GD&amp;ĐT khu vực TP.HCM và các tỉnh phía Nam.</p>
-            <button type="button" id="copy-address-btn" class="btn btn--outline-dark btn--rect btn--sm mt-lg">
-              <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">content_copy</span>
-              <span>Sao chép địa chỉ</span>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Result Modal -->
-  <div id="result-modal" class="modal-backdrop" hidden>
-    <div class="modal-card modal-card--sm">
-      <div class="modal-success-icon">
-        <span class="material-symbols-outlined" style="font-size:32px" aria-hidden="true">check_circle</span>
-      </div>
-      <h2 class="heading-md">Kiểm tra biểu mẫu thành công</h2>
-      <p id="result-text" class="body-md text-muted mt-sm"></p>
-      <button type="button" id="result-close" class="btn btn--primary btn--rect btn--full mt-xl">Đóng thông báo</button>
-    </div>
-  </div>
-
-  <!-- Toast -->
-  <div id="toast" class="toast toast--success" role="status" hidden></div>
-
-  <!-- Footer -->
-  <footer class="site-footer site-footer--gradient">
-    <div class="container site-footer__inner">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="./index.html" class="footer-brand__link">
-            <span class="brand-logo-box brand-logo-box--sm">
-              <img src="./assets/logo-sttech.png" alt="" class="brand-logo" width="337" height="409" />
-              <span class="brand-logo-text">STTech</span>
-            </span>
-            <span class="footer-brand__name">Công ty Cổ phần Đầu tư Công nghệ ST</span>
-          </a>
-          <p class="footer-brand__desc">Chuyên phát triển hệ sinh thái phần mềm quản lý giáo dục, nhân sự và chuyển đổi số cho Sở/Phòng GD&amp;ĐT, trường học và cơ quan Nhà nước trên toàn quốc.</p>
-          <div class="footer-cert">
-            <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
-            <span>Đạt chuẩn Thông tư Bộ GD&amp;ĐT &amp; An toàn dữ liệu</span>
+          <div>
+            <h2 class="footer-heading">Thông tin liên hệ</h2>
+            <ul class="footer-contact">
+              <li>
+                <span
+                  class="material-symbols-outlined text-sky"
+                  aria-hidden="true"
+                  >location_on</span
+                >
+                <span
+                  >Khu Công nghệ phần mềm ĐHQG TP.HCM, P. Linh Trung, TP. Thủ
+                  Đức, TP. Hồ Chí Minh</span
+                >
+              </li>
+              <li>
+                <span
+                  class="material-symbols-outlined"
+                  style="color: var(--color-success-bg)"
+                  aria-hidden="true"
+                  >call</span
+                >
+                <span><strong>Hotline:</strong> 028 7300 6868</span>
+              </li>
+              <li>
+                <span
+                  class="material-symbols-outlined text-sky"
+                  aria-hidden="true"
+                  >mail</span
+                >
+                <span>contact@sttech.vn</span>
+              </li>
+              <li>
+                <span
+                  class="material-symbols-outlined text-sky"
+                  aria-hidden="true"
+                  >forum</span
+                >
+                <span><strong>Zalo OA:</strong> STTech Hỗ trợ Giáo dục</span>
+              </li>
+            </ul>
           </div>
         </div>
 
-        <div>
-          <h2 class="footer-heading">Điều hướng nhanh</h2>
-          <ul class="footer-links">
-            <li><a href="./san-pham.html">Sản phẩm</a></li>
-            <li><a href="./hoat-dong.html">Hoạt động &amp; Tin tức</a></li>
-            <li><a href="./hoat-dong.html#tuyen-dung">Tuyển dụng</a></li>
-            <li><a href="./chinh-sach.html">Chính sách &amp; Điều khoản</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">Thông tin liên hệ</h2>
-          <ul class="footer-contact">
-            <li>
-              <span class="material-symbols-outlined text-sky" aria-hidden="true">location_on</span>
-              <span>Khu Công nghệ phần mềm ĐHQG TP.HCM, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí Minh</span>
-            </li>
-            <li>
-              <span class="material-symbols-outlined" style="color:var(--color-success-bg)" aria-hidden="true">call</span>
-              <span><strong>Hotline:</strong> 028 7300 6868</span>
-            </li>
-            <li>
-              <span class="material-symbols-outlined text-sky" aria-hidden="true">mail</span>
-              <span>contact@sttech.vn</span>
-            </li>
-            <li>
-              <span class="material-symbols-outlined text-sky" aria-hidden="true">forum</span>
-              <span><strong>Zalo OA:</strong> STTech Hỗ trợ Giáo dục</span>
-            </li>
-          </ul>
+        <div class="footer-bottom">
+          <p>
+            © 2026 Công ty Cổ phần Đầu tư Công nghệ ST (STTech). Bảo lưu mọi
+            quyền.
+          </p>
         </div>
       </div>
+    </footer>
 
-      <div class="footer-bottom">
-        <p>© 2026 Công ty Cổ phần Đầu tư Công nghệ ST (STTech). Bảo lưu mọi quyền.</p>
+    <!-- Floating Quick Actions -->
+    <div class="floating-stack">
+      <div class="floating-buttons">
+        <a
+          href="#consult-form"
+          class="fab fab--brand"
+          title="Tư vấn miễn phí"
+          aria-label="Tư vấn miễn phí"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >support_agent</span
+          >
+        </a>
+        <a
+          href="tel:+842873006868"
+          class="fab fab--phone"
+          title="Gọi tư vấn miễn phí 028 7300 6868"
+          aria-label="Gọi tư vấn miễn phí 028 7300 6868"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+        </a>
+        <a
+          href="#consult-form"
+          class="fab fab--zalo"
+          title="Nhắn Zalo OA STTech Hỗ trợ Giáo dục"
+          aria-label="Nhắn Zalo OA STTech Hỗ trợ Giáo dục"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2C6.48 2 2 6.03 2 11c0 2.74 1.38 5.2 3.55 6.85L4.5 21.5l4.02-1.85C9.62 19.88 10.79 20 12 20c5.52 0 10-4.03 10-9s-4.48-9-10-9zm4.25 11.75h-5.5a.75.75 0 0 1-.6-1.2l3.82-5.05H10.5a.75.75 0 0 1 0-1.5h5a.75.75 0 0 1 .6 1.2l-3.82 5.05h3.97a.75.75 0 0 1 0 1.5z"
+            />
+          </svg>
+        </a>
       </div>
     </div>
-  </footer>
 
-  <!-- Floating Quick Actions -->
-  <div class="floating-stack">
-    <div class="floating-buttons">
-      <a href="#consult-form" class="fab fab--brand" title="Tư vấn miễn phí" aria-label="Tư vấn miễn phí">
-        <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
-      </a>
-      <a href="tel:+842873006868" class="fab fab--phone" title="Gọi tư vấn miễn phí 028 7300 6868" aria-label="Gọi tư vấn miễn phí 028 7300 6868">
-        <span class="material-symbols-outlined" aria-hidden="true">call</span>
-      </a>
-      <a href="#consult-form" class="fab fab--zalo" title="Nhắn Zalo OA STTech Hỗ trợ Giáo dục" aria-label="Nhắn Zalo OA STTech Hỗ trợ Giáo dục">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.03 2 11c0 2.74 1.38 5.2 3.55 6.85L4.5 21.5l4.02-1.85C9.62 19.88 10.79 20 12 20c5.52 0 10-4.03 10-9s-4.48-9-10-9zm4.25 11.75h-5.5a.75.75 0 0 1-.6-1.2l3.82-5.05H10.5a.75.75 0 0 1 0-1.5h5a.75.75 0 0 1 .6 1.2l-3.82 5.05h3.97a.75.75 0 0 1 0 1.5z"/></svg>
-      </a>
-    </div>
-  </div>
-
-  <!-- Mobile Drawer -->
-  <div id="mobile-drawer" class="drawer-backdrop" hidden>
-    <div class="drawer-panel">
-      <div class="drawer-header">
-        <span class="title-lg">STTech Menu</span>
-        <button type="button" id="mobile-close-btn" class="drawer-close-btn" aria-label="Đóng menu">
-          <span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">close</span>
-        </button>
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="drawer-backdrop" hidden>
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <span class="title-lg">STTech Menu</span>
+          <button
+            type="button"
+            id="mobile-close-btn"
+            class="drawer-close-btn"
+            aria-label="Đóng menu"
+          >
+            <span
+              class="material-symbols-outlined"
+              style="font-size: 20px"
+              aria-hidden="true"
+              >close</span
+            >
+          </button>
+        </div>
+        <nav class="drawer-nav" aria-label="Điều hướng di động">
+          <a href="./index.html" class="drawer-link">Trang chủ</a>
+          <a href="./san-pham.html" class="drawer-link">Sản phẩm</a>
+          <a href="./hoat-dong.html" class="drawer-link"
+            >Hoạt động &amp; Tin tức</a
+          >
+          <a
+            href="./lien-he.html"
+            aria-current="page"
+            class="drawer-link is-active"
+            >Liên hệ</a
+          >
+          <a href="./chinh-sach.html" class="drawer-link">Chính sách</a>
+        </nav>
       </div>
-      <nav class="drawer-nav" aria-label="Điều hướng di động">
-        <a href="./index.html" class="drawer-link">Trang chủ</a>
-        <a href="./san-pham.html" class="drawer-link">Sản phẩm</a>
-        <a href="./hoat-dong.html" class="drawer-link">Hoạt động &amp; Tin tức</a>
-        <a href="./lien-he.html" aria-current="page" class="drawer-link is-active">Liên hệ</a>
-        <a href="./chinh-sach.html" class="drawer-link">Chính sách</a>
-      </nav>
     </div>
-  </div>
 
-  <script src="./js/data.js" defer></script>
-  <script src="./js/common.js" defer></script>
-  <script src="./js/contact.js" defer></script>
-</body>
+    <script src="./js/data.js" defer></script>
+    <script src="./js/common.js" defer></script>
+    <script src="./js/contact.js" defer></script>
+  </body>
 </html>
