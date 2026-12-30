@@ -1,781 +1,1629 @@
 <!doctype html>
 <html lang="vi">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sản phẩm phần mềm — STTech</title>
-  <link rel="icon" type="image/png" href="./assets/favicon.png" />
-  <meta name="description" content="Danh mục sản phẩm phần mềm giáo dục STTech: AMS, DMS, TMIS, CBVC, DTI, EDIS, EBook, LMS, RMS và EMS." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/variables.css" />
-  <link rel="stylesheet" href="./css/base.css" />
-  <link rel="stylesheet" href="./css/layout.css" />
-  <link rel="stylesheet" href="./css/pages.css" />
-</head>
-<body class="bg-surface">
-
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container site-header__inner">
-      <a href="./index.html" class="brand-link">
-        <span class="brand-logo-box">
-          <img src="./assets/logo-sttech.png" alt="" class="brand-logo" width="337" height="409" />
-          <span class="brand-logo-text">STTech</span>
-        </span>
-      </a>
-
-      <nav class="site-nav" aria-label="Điều hướng chính">
-        <a href="./index.html" class="nav-link">Trang chủ</a>
-
-        <div id="products-dropdown-wrap" class="nav-dropdown">
-          <button type="button" id="products-dropdown-btn" class="nav-link is-active" aria-expanded="false" aria-haspopup="true" aria-current="page">
-            <span>Sản phẩm</span>
-            <span class="material-symbols-outlined nav-dropdown__arrow" aria-hidden="true">keyboard_arrow_down</span>
-          </button>
-
-          <div id="products-dropdown-menu" class="nav-dropdown__menu">
-            <div class="nav-dropdown__panel">
-              <div class="nav-dropdown__title">Hệ sinh thái phần mềm</div>
-              <div class="nav-dropdown__list">
-                <a href="#ams" class="nav-dropdown__item">
-                  <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">school</span></span>
-                  <span>
-                    <span class="nav-dropdown__item-title">AMS — Tuyển sinh đầu cấp</span>
-                    <span class="nav-dropdown__item-desc">Số hóa quy trình tuyển sinh trực tuyến</span>
-                  </span>
-                </a>
-                <a href="#dms" class="nav-dropdown__item">
-                  <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">workspace_premium</span></span>
-                  <span>
-                    <span class="nav-dropdown__item-title">DMS — Văn bằng Chứng chỉ</span>
-                    <span class="nav-dropdown__item-desc">Quản lý, tra cứu &amp; liên thông dữ liệu</span>
-                  </span>
-                </a>
-                <a href="#tmis" class="nav-dropdown__item">
-                  <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">assignment</span></span>
-                  <span>
-                    <span class="nav-dropdown__item-title">TMIS — Đánh giá Chuẩn</span>
-                    <span class="nav-dropdown__item-desc">Chuẩn Hiệu trưởng &amp; Giáo viên (TT14, TT20)</span>
-                  </span>
-                </a>
-                <a href="#cbvc" class="nav-dropdown__item">
-                  <span class="icon-box icon-box--sm icon-box--warning-soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">groups</span></span>
-                  <span>
-                    <span class="nav-dropdown__item-title">CBVC — Hồ sơ Cán bộ</span>
-                    <span class="nav-dropdown__item-desc">Quản lý nhân sự &amp; cảnh báo nâng lương</span>
-                  </span>
-                </a>
-                <a href="#dti" class="nav-dropdown__item">
-                  <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">monitoring</span></span>
-                  <span>
-                    <span class="nav-dropdown__item-title">DTI — Chuyển đổi số</span>
-                    <span class="nav-dropdown__item-desc">Đo lường &amp; xếp hạng chỉ số DTI giáo dục</span>
-                  </span>
-                </a>
-                <a href="#edis" class="nav-dropdown__item">
-                  <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">inventory_2</span></span>
-                  <span>
-                    <span class="nav-dropdown__item-title">EDIS — Số hóa Lưu trữ</span>
-                    <span class="nav-dropdown__item-desc">Kho tài liệu điện tử &amp; nhận dạng OCR</span>
-                  </span>
-                </a>
-                <a href="#ebook-lms" class="nav-dropdown__item">
-                  <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">auto_stories</span></span>
-                  <span>
-                    <span class="nav-dropdown__item-title">EBook, LMS &amp; RMS</span>
-                    <span class="nav-dropdown__item-desc">Thư viện số &amp; hệ thống E-Learning</span>
-                  </span>
-                </a>
-              </div>
-              <div class="nav-dropdown__footer">
-                <a href="#ems" class="nav-dropdown__more">
-                  <span>Xem hệ thống khác (EMS)</span>
-                  <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_forward</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <a href="./hoat-dong.html" class="nav-link">Hoạt động &amp; Tin tức</a>
-        <a href="./lien-he.html" class="nav-link">Liên hệ</a>
-        <a href="./chinh-sach.html" class="nav-link">Chính sách</a>
-      </nav>
-
-      <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Mở menu điều hướng" aria-expanded="false">
-        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
-      </button>
-    </div>
-  </header>
-
-  <main>
-    <!-- Top Centered Intro -->
-    <section class="products-intro">
-      <div class="container container--narrow">
-        <span class="badge badge--outline badge--upper">
-          <span class="material-symbols-outlined text-brand" style="font-size:16px" aria-hidden="true">verified</span>
-          <span>Bộ sản phẩm STTech</span>
-        </span>
-        <h1 class="heading-display mt-lg">
-          Phần mềm <span class="text-brand">chuyên biệt</span>
-          <span style="display:block">cho Giáo dục</span>
-        </h1>
-        <p class="body-lg text-muted mt-md" style="max-width:42rem; margin-inline:auto">
-          15+ sản phẩm phần mềm được xây dựng chuyên sâu cho nhu cầu thực tế của các cơ quan nhà nước, trường học và đơn vị giáo dục tại Việt Nam.
-        </p>
-      </div>
-    </section>
-
-    <!-- Sticky Filter Bar -->
-    <div class="filter-bar">
-      <div class="container filter-bar__inner" role="group" aria-label="Lọc theo nhóm nghiệp vụ">
-        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Tất cả sản phẩm</button>
-        <button type="button" class="filter-btn" data-filter="giao-duc" aria-pressed="false">Quản lý Giáo dục</button>
-        <button type="button" class="filter-btn" data-filter="nhan-su" aria-pressed="false">Nhân sự &amp; Cán bộ</button>
-        <button type="button" class="filter-btn" data-filter="hoc-tap-so" aria-pressed="false">Học tập số</button>
-        <button type="button" class="filter-btn" data-filter="chuyen-doi-so" aria-pressed="false">Chuyển đổi số</button>
-      </div>
-    </div>
-
-    <!-- 1. AMS — Dark Showcase -->
-    <section id="ams" data-group="giao-duc" class="product-row section-block--light" style="padding-block:var(--space-2xl)">
-      <div class="container">
-        <div class="product-dark-card">
-          <div class="split-row">
-            <div class="split-copy split-copy--lg col-6">
-              <div class="split-copy__label">
-                <span class="material-symbols-outlined text-sky" style="font-size:26px" aria-hidden="true">school</span>
-                <span class="heading-md">AMS</span>
-                <span class="badge badge--dark text-sky">Tuyển sinh đầu cấp</span>
-              </div>
-              <h2 class="heading-lg">
-                Phần mềm Quản lý <span class="text-sky" style="display:block">Tuyển sinh đầu cấp</span>
-              </h2>
-              <p class="body-lg" style="color:var(--color-dark-text-muted)">
-                AMS số hóa toàn bộ quy trình tuyển sinh đầu cấp — quản lý thông tin, tiến hành tuyển sinh chuyên nghiệp, nhanh chóng với khả năng kiểm soát tốt, tránh những sai sót và tiêu cực.
-              </p>
-              <ul class="checklist checklist--dark">
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Đăng ký hồ sơ trực tuyến, giảm tải thủ công</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Phân tuyến tự động theo địa bàn và chỉ tiêu</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Thống kê, báo cáo theo Sở GD&amp;ĐT yêu cầu</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Liên thông dữ liệu Phòng GD ↔ Sở GD&amp;ĐT</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Tra cứu kết quả trực tuyến cho phụ huynh</span></li>
-              </ul>
-              <div class="row-wrap pt-sm">
-                <a href="./lien-he.html?product=AMS" class="btn btn--primary">
-                  <span>Dùng thử miễn phí</span>
-                  <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_forward</span>
-                </a>
-                <a href="./lien-he.html?product=AMS" class="btn btn--outline-dark">Xem demo</a>
-              </div>
-            </div>
-
-            <div class="col-6 stack-md">
-              <div class="media-card media-card--dark anim-showcase-1">
-                <div class="media-card__inner media-fallback">
-                  <img
-                    src="./assets/san-pham-ams.jpg"
-                    alt="Giao diện đa thiết bị phần mềm Tuyển sinh đầu cấp AMS"
-                    class="aspect-16-10"
-                  />
-                  <div class="sheen-overlay anim-sheen-sweep" aria-hidden="true"></div>
-                </div>
-                <div class="float-badge float-badge--dark float-badge--tl">
-                  <span class="live-dot live-dot--success">
-                    <span class="live-dot__ring"></span>
-                    <span class="live-dot__core"></span>
-                  </span>
-                  <span>ĐANG MỞ TUYỂN SINH</span>
-                </div>
-              </div>
-              <div class="metric-strip metric-strip--dark">
-                <div><div class="title-lg tabular-nums">1,248</div><div class="metric-strip__label">Hồ sơ nộp</div></div>
-                <div><div class="title-lg tabular-nums text-sky">956</div><div class="metric-strip__label">Đã xét duyệt</div></div>
-                <div><div class="title-lg tabular-nums">15 Trường</div><div class="metric-strip__label">Liên thông</div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. DMS -->
-    <section id="dms" data-group="giao-duc" class="product-row section-block section-block--md section-block--surface">
-      <div class="container split-row">
-        <div class="split-copy split-copy--lg col-6">
-          <div class="split-copy__label">
-            <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">workspace_premium</span></span>
-            <span class="heading-md">DMS</span>
-            <span class="badge badge--info">Văn bằng chứng chỉ</span>
-          </div>
-          <h2 class="heading-lg">
-            Phần mềm Quản lý <span class="text-brand" style="display:block">Văn bằng Chứng chỉ</span>
-          </h2>
-          <p class="body-lg text-muted">
-            Hệ thống DMS giúp liên thông dữ liệu đơn vị trực thuộc Phòng GD&amp;ĐT đến Phòng GD&amp;ĐT và trả kết quả cho đơn vị, đảm bảo tính chính xác, minh bạch trong quản lý văn bằng.
-          </p>
-          <ul class="checklist">
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Cấp phát văn bằng, chứng chỉ điện tử có mã QR</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Liên thông dữ liệu từ Trường → Phòng → Sở</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Tra cứu văn bằng trực tuyến cho công dân</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Phòng chống giả mạo bằng chữ ký số</span></li>
-          </ul>
-          <div class="row-wrap pt-sm">
-            <a href="./lien-he.html?product=DMS" class="btn btn--primary">
-              <span>Xem demo DMS</span>
-              <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_forward</span>
-            </a>
-            <a href="./lien-he.html?product=DMS" class="btn btn--outline">Tư vấn</a>
-          </div>
-        </div>
-
-        <div class="col-6 stack-md">
-          <div class="media-card anim-showcase-2">
-            <div class="media-card__inner media-fallback--light">
-              <img
-                src="./assets/san-pham-dms.jpg"
-                alt="Hệ thống Quản lý Văn bằng Chứng chỉ điện tử DMS trên laptop và smartphone"
-                class="aspect-16-10"
-              />
-              <div class="sheen-overlay anim-sheen-sweep" aria-hidden="true"></div>
-              <div class="qr-scan-line qr-scan-line--green anim-scan-sweep" aria-hidden="true"></div>
-            </div>
-            <div class="float-badge float-badge--bl">
-              <span class="live-dot live-dot--success">
-                <span class="live-dot__ring"></span>
-                <span class="live-dot__core"></span>
-              </span>
-              <span>Xác thực QR tức thì</span>
-            </div>
-          </div>
-          <div class="metric-strip">
-            <div><div class="title-lg tabular-nums">12,480</div><div class="metric-strip__label">Đã cấp</div></div>
-            <div><div class="title-lg tabular-nums text-success">100%</div><div class="metric-strip__label">Chính xác</div></div>
-            <div><div class="title-lg tabular-nums">0</div><div class="metric-strip__label">Giả mạo</div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. TMIS -->
-    <section id="tmis" data-group="giao-duc" class="product-row section-block section-block--md section-block--light">
-      <div class="container split-row">
-        <div class="col-6 order-lg-1">
-          <div class="tmis-frame anim-showcase-1">
-            <div class="media-card__inner media-fallback--light">
-              <img
-                src="./assets/san-pham-tmis.jpg"
-                alt="Hiệu trưởng và giáo viên cùng rà soát phiếu đánh giá chuẩn nghề nghiệp TMIS"
-                class="aspect-4-3"
-              />
-              <div class="sheen-overlay anim-sheen-sweep" aria-hidden="true"></div>
-            </div>
-            <div class="float-badge float-badge--br text-brand">
-              <span class="material-symbols-outlined" style="font-size:16px" aria-hidden="true">verified</span>
-              <span>Đánh giá chuẩn nghề nghiệp</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="split-copy split-copy--lg col-6 order-lg-2">
-          <div class="split-copy__label">
-            <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">assignment</span></span>
-            <span class="heading-md">TMIS</span>
-            <span class="badge badge--info">Chuẩn nghề nghiệp</span>
-          </div>
-          <h2 class="heading-lg">
-            Phần mềm Đánh giá <span class="text-brand" style="display:block">Chuẩn Hiệu trưởng &amp; Giáo viên</span>
-          </h2>
-          <p class="body-lg text-muted">
-            TMIS thực hiện đánh giá chuẩn Hiệu trưởng và chuẩn nghề nghiệp Giáo viên đúng theo Thông tư của Bộ GD&amp;ĐT, giúp các đơn vị thực hiện đúng quy định và tiết kiệm thời gian hành chính.
-          </p>
-          <ul class="checklist">
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Áp dụng đúng Thông tư 14/2018 (TT Hiệu trưởng)</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Đánh giá chuẩn nghề nghiệp GV theo Thông tư 20/2018</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Tổng hợp kết quả tự động, gửi liên Phòng/Sở</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Lưu trữ lịch sử đánh giá nhiều năm</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>In ấn phiếu đánh giá đúng mẫu quy định</span></li>
-          </ul>
-          <div class="row-wrap pt-sm">
-            <a href="./lien-he.html?product=TMIS" class="btn btn--primary">
-              <span>Xem demo TMIS</span>
-              <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_forward</span>
-            </a>
-            <a href="./lien-he.html?product=TMIS" class="btn btn--outline">Tư vấn</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. CBVC -->
-    <section id="cbvc" data-group="nhan-su" class="product-row section-block section-block--md section-block--surface">
-      <div class="container split-row">
-        <div class="split-copy split-copy--lg col-6">
-          <div class="split-copy__label">
-            <span class="icon-box icon-box--sm icon-box--warning-soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">groups</span></span>
-            <span class="heading-md">CBVC</span>
-            <span class="badge badge--warning">Hồ sơ cán bộ viên chức</span>
-          </div>
-          <h2 class="heading-lg">
-            Phần mềm Quản lý Hồ sơ <span class="text-brand" style="display:block">Cán bộ, Công chức, Viên chức</span>
-          </h2>
-          <p class="body-lg text-muted">
-            Hệ thống cung cấp bộ giải pháp hỗ trợ quản lý hồ sơ cán bộ, công chức viên chức và cảnh báo nâng bậc lương đúng hạn — đáp ứng đầy đủ quy định pháp lý hiện hành.
-          </p>
-          <ul class="checklist">
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Lưu trữ hồ sơ cán bộ điện tử đầy đủ, an toàn</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Cảnh báo tự động ngày đến hạn nâng bậc lương</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Đánh giá phân loại cuối năm theo Nghị định 90/2020</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Xuất báo cáo tổng hợp theo mẫu cơ quan quản lý</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Theo dõi quá trình công tác, đào tạo, bồi dưỡng</span></li>
-          </ul>
-          <div class="row-wrap pt-sm">
-            <a href="./lien-he.html?product=CBVC" class="btn btn--primary">
-              <span>Tư vấn ngay</span>
-              <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_forward</span>
-            </a>
-            <a href="./lien-he.html?product=CBVC" class="btn btn--outline">Xem demo</a>
-          </div>
-        </div>
-
-        <div class="col-6">
-          <div class="sheen-frame anim-showcase-2 media-fallback--light" style="box-shadow:var(--shadow-xl)">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sản phẩm phần mềm — STTech</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <meta
+      name="description"
+      content="Danh mục sản phẩm phần mềm giáo dục STTech: AMS, DMS, TMIS, CBVC, DTI, EDIS, EBook, LMS, RMS và EMS."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body class="bg-surface">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="./index.html" class="brand-link">
+          <span class="brand-logo-box">
             <img
-              src="./assets/san-pham-cbvc.jpg"
-              alt="Không gian quản lý hồ sơ cán bộ viên chức CBVC trong văn phòng hiện đại"
-              class="aspect-4-3"
+              src="./assets/logo-sttech.png"
+              alt=""
+              class="brand-logo"
+              width="337"
+              height="409"
             />
-            <div class="sheen-overlay anim-sheen-sweep" aria-hidden="true"></div>
-            <div class="float-badge float-badge--bl" style="color:var(--color-on-warning-bg)">
-              <span class="material-symbols-outlined" style="font-size:16px" aria-hidden="true">notifications_active</span>
-              <span>Cảnh báo nâng bậc lương</span>
+            <span class="brand-logo-text">STTech</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Điều hướng chính">
+          <a href="./index.html" class="nav-link">Trang chủ</a>
+
+          <div id="products-dropdown-wrap" class="nav-dropdown">
+            <button
+              type="button"
+              id="products-dropdown-btn"
+              class="nav-link is-active"
+              aria-expanded="false"
+              aria-haspopup="true"
+              aria-current="page"
+            >
+              <span>Sản phẩm</span>
+              <span
+                class="material-symbols-outlined nav-dropdown__arrow"
+                aria-hidden="true"
+                >keyboard_arrow_down</span
+              >
+            </button>
+
+            <div id="products-dropdown-menu" class="nav-dropdown__menu">
+              <div class="nav-dropdown__panel">
+                <div class="nav-dropdown__title">Hệ sinh thái phần mềm</div>
+                <div class="nav-dropdown__list">
+                  <a href="#ams" class="nav-dropdown__item">
+                    <span class="icon-box icon-box--sm icon-box--soft"
+                      ><span
+                        class="material-symbols-outlined"
+                        style="font-size: 20px"
+                        aria-hidden="true"
+                        >school</span
+                      ></span
+                    >
+                    <span>
+                      <span class="nav-dropdown__item-title"
+                        >AMS — Tuyển sinh đầu cấp</span
+                      >
+                      <span class="nav-dropdown__item-desc"
+                        >Số hóa quy trình tuyển sinh trực tuyến</span
+                      >
+                    </span>
+                  </a>
+                  <a href="#dms" class="nav-dropdown__item">
+                    <span class="icon-box icon-box--sm icon-box--soft"
+                      ><span
+                        class="material-symbols-outlined"
+                        style="font-size: 20px"
+                        aria-hidden="true"
+                        >workspace_premium</span
+                      ></span
+                    >
+                    <span>
+                      <span class="nav-dropdown__item-title"
+                        >DMS — Văn bằng Chứng chỉ</span
+                      >
+                      <span class="nav-dropdown__item-desc"
+                        >Quản lý, tra cứu &amp; liên thông dữ liệu</span
+                      >
+                    </span>
+                  </a>
+                  <a href="#tmis" class="nav-dropdown__item">
+                    <span class="icon-box icon-box--sm icon-box--soft"
+                      ><span
+                        class="material-symbols-outlined"
+                        style="font-size: 20px"
+                        aria-hidden="true"
+                        >assignment</span
+                      ></span
+                    >
+                    <span>
+                      <span class="nav-dropdown__item-title"
+                        >TMIS — Đánh giá Chuẩn</span
+                      >
+                      <span class="nav-dropdown__item-desc"
+                        >Chuẩn Hiệu trưởng &amp; Giáo viên (TT14, TT20)</span
+                      >
+                    </span>
+                  </a>
+                  <a href="#cbvc" class="nav-dropdown__item">
+                    <span class="icon-box icon-box--sm icon-box--warning-soft"
+                      ><span
+                        class="material-symbols-outlined"
+                        style="font-size: 20px"
+                        aria-hidden="true"
+                        >groups</span
+                      ></span
+                    >
+                    <span>
+                      <span class="nav-dropdown__item-title"
+                        >CBVC — Hồ sơ Cán bộ</span
+                      >
+                      <span class="nav-dropdown__item-desc"
+                        >Quản lý nhân sự &amp; cảnh báo nâng lương</span
+                      >
+                    </span>
+                  </a>
+                  <a href="#dti" class="nav-dropdown__item">
+                    <span class="icon-box icon-box--sm icon-box--soft"
+                      ><span
+                        class="material-symbols-outlined"
+                        style="font-size: 20px"
+                        aria-hidden="true"
+                        >monitoring</span
+                      ></span
+                    >
+                    <span>
+                      <span class="nav-dropdown__item-title"
+                        >DTI — Chuyển đổi số</span
+                      >
+                      <span class="nav-dropdown__item-desc"
+                        >Đo lường &amp; xếp hạng chỉ số DTI giáo dục</span
+                      >
+                    </span>
+                  </a>
+                  <a href="#edis" class="nav-dropdown__item">
+                    <span class="icon-box icon-box--sm icon-box--soft"
+                      ><span
+                        class="material-symbols-outlined"
+                        style="font-size: 20px"
+                        aria-hidden="true"
+                        >inventory_2</span
+                      ></span
+                    >
+                    <span>
+                      <span class="nav-dropdown__item-title"
+                        >EDIS — Số hóa Lưu trữ</span
+                      >
+                      <span class="nav-dropdown__item-desc"
+                        >Kho tài liệu điện tử &amp; nhận dạng OCR</span
+                      >
+                    </span>
+                  </a>
+                  <a href="#ebook-lms" class="nav-dropdown__item">
+                    <span class="icon-box icon-box--sm icon-box--soft"
+                      ><span
+                        class="material-symbols-outlined"
+                        style="font-size: 20px"
+                        aria-hidden="true"
+                        >auto_stories</span
+                      ></span
+                    >
+                    <span>
+                      <span class="nav-dropdown__item-title"
+                        >EBook, LMS &amp; RMS</span
+                      >
+                      <span class="nav-dropdown__item-desc"
+                        >Thư viện số &amp; hệ thống E-Learning</span
+                      >
+                    </span>
+                  </a>
+                </div>
+                <div class="nav-dropdown__footer">
+                  <a href="#ems" class="nav-dropdown__more">
+                    <span>Xem hệ thống khác (EMS)</span>
+                    <span
+                      class="material-symbols-outlined"
+                      style="font-size: 18px"
+                      aria-hidden="true"
+                      >arrow_forward</span
+                    >
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
+
+          <a href="./hoat-dong.html" class="nav-link"
+            >Hoạt động &amp; Tin tức</a
+          >
+          <a href="./lien-he.html" class="nav-link">Liên hệ</a>
+          <a href="./chinh-sach.html" class="nav-link">Chính sách</a>
+        </nav>
+
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          class="mobile-menu-btn"
+          aria-label="Mở menu điều hướng"
+          aria-expanded="false"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Top Centered Intro -->
+      <section class="products-intro">
+        <div class="container container--narrow">
+          <span class="badge badge--outline badge--upper">
+            <span
+              class="material-symbols-outlined text-brand"
+              style="font-size: 16px"
+              aria-hidden="true"
+              >verified</span
+            >
+            <span>Bộ sản phẩm STTech</span>
+          </span>
+          <h1 class="heading-display mt-lg">
+            Phần mềm <span class="text-brand">chuyên biệt</span>
+            <span style="display: block">cho Giáo dục</span>
+          </h1>
+          <p
+            class="body-lg text-muted mt-md"
+            style="max-width: 42rem; margin-inline: auto"
+          >
+            10+ sản phẩm phần mềm được xây dựng chuyên sâu cho nhu cầu thực tế
+            của các cơ quan nhà nước, trường học và đơn vị giáo dục tại Việt
+            Nam.
+          </p>
+        </div>
+      </section>
+
+      <!-- Sticky Filter Bar -->
+      <div class="filter-bar">
+        <div
+          class="container filter-bar__inner"
+          role="group"
+          aria-label="Lọc theo nhóm nghiệp vụ"
+        >
+          <button
+            type="button"
+            class="filter-btn is-active"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            Tất cả sản phẩm
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="giao-duc"
+            aria-pressed="false"
+          >
+            Quản lý Giáo dục
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="nhan-su"
+            aria-pressed="false"
+          >
+            Nhân sự &amp; Cán bộ
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="hoc-tap-so"
+            aria-pressed="false"
+          >
+            Học tập số
+          </button>
+          <button
+            type="button"
+            class="filter-btn"
+            data-filter="chuyen-doi-so"
+            aria-pressed="false"
+          >
+            Chuyển đổi số
+          </button>
         </div>
       </div>
-    </section>
 
-    <!-- 5. DTI — Dark Showcase -->
-    <section id="dti" data-group="chuyen-doi-so" class="product-row section-block--light" style="padding-block:var(--space-2xl)">
-      <div class="container">
-        <div class="product-dark-card">
-          <div class="split-row">
-            <div class="split-copy split-copy--lg col-6">
-              <div class="split-copy__label">
-                <span class="material-symbols-outlined text-sky" style="font-size:26px" aria-hidden="true">monitoring</span>
-                <span class="heading-md">DTI</span>
-                <span class="badge badge--dark text-sky">Đánh giá chuyển đổi số</span>
+      <!-- 1. AMS — Dark Showcase -->
+      <section
+        id="ams"
+        data-group="giao-duc"
+        class="product-row section-block--light"
+        style="padding-block: var(--space-2xl)"
+      >
+        <div class="container">
+          <div class="product-dark-card">
+            <div class="split-row">
+              <div class="split-copy split-copy--lg col-6">
+                <div class="split-copy__label">
+                  <span
+                    class="material-symbols-outlined text-sky"
+                    style="font-size: 26px"
+                    aria-hidden="true"
+                    >school</span
+                  >
+                  <span class="heading-md">AMS</span>
+                  <span class="badge badge--dark text-sky"
+                    >Tuyển sinh đầu cấp</span
+                  >
+                </div>
+                <h2 class="heading-lg">
+                  Phần mềm Quản lý
+                  <span class="text-sky" style="display: block"
+                    >Tuyển sinh đầu cấp</span
+                  >
+                </h2>
+                <p class="body-lg" style="color: var(--color-dark-text-muted)">
+                  AMS số hóa toàn bộ quy trình tuyển sinh đầu cấp — quản lý
+                  thông tin, tiến hành tuyển sinh chuyên nghiệp, nhanh chóng với
+                  khả năng kiểm soát tốt, tránh những sai sót và tiêu cực.
+                </p>
+                <ul class="checklist checklist--dark">
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span>Đăng ký hồ sơ trực tuyến, giảm tải thủ công</span>
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span>Phân tuyến tự động theo địa bàn và chỉ tiêu</span>
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span>Thống kê, báo cáo theo Sở GD&amp;ĐT yêu cầu</span>
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span>Liên thông dữ liệu Phòng GD ↔ Sở GD&amp;ĐT</span>
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span>Tra cứu kết quả trực tuyến cho phụ huynh</span>
+                  </li>
+                </ul>
+                <div class="row-wrap pt-sm">
+                  <a href="./lien-he.html?product=AMS" class="btn btn--primary">
+                    <span>Dùng thử miễn phí</span>
+                    <span
+                      class="material-symbols-outlined"
+                      style="font-size: 18px"
+                      aria-hidden="true"
+                      >arrow_forward</span
+                    >
+                  </a>
+                  <a
+                    href="./lien-he.html?product=AMS"
+                    class="btn btn--outline-dark"
+                    >Xem demo</a
+                  >
+                </div>
               </div>
-              <h2 class="heading-lg">
-                Phần mềm Đánh giá <span class="text-sky" style="display:block">Chuyển đổi số trong Giáo dục</span>
-              </h2>
-              <p class="body-lg" style="color:var(--color-dark-text-muted)">
-                DTI (Digital Transformation Index) — hệ thống đánh giá mức độ chuyển đổi số của các cơ sở giáo dục, hỗ trợ cơ quan quản lý đo lường, phân tích và lập kế hoạch chuyển đổi số phù hợp với chiến lược quốc gia.
-              </p>
-              <ul class="checklist checklist--dark">
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Bộ tiêu chí đánh giá theo Khung tham chiếu Chuyển đổi số Bộ GD&amp;ĐT</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Tự đánh giá trực tuyến, giảm thời lực báo cáo thủ công</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Dashboard tổng hợp chỉ số DTI theo Phòng / Sở / Tỉnh</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>So sánh, xếp hạng các đơn vị trong cùng địa bàn</span></li>
-                <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Xuất báo cáo DTI theo mẫu chuẩn và theo yêu cầu</span></li>
-              </ul>
-              <div class="row-wrap pt-sm">
-                <a href="./lien-he.html?product=DTI" class="btn btn--primary">
-                  <span>Xem demo DTI</span>
-                  <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_forward</span>
-                </a>
-                <a href="./lien-he.html?product=DTI" class="btn btn--outline-dark">Tư vấn triển khai</a>
-              </div>
-            </div>
 
-            <div class="col-6 stack-md">
-              <div class="browser-card browser-card--dark anim-showcase-2">
-                <div class="browser-bar browser-bar--dark">
-                  <div class="browser-dots" aria-hidden="true">
-                    <span class="browser-dot" style="background:var(--color-error)"></span>
-                    <span class="browser-dot" style="background:var(--color-warning-solid)"></span>
-                    <span class="browser-dot" style="background:var(--color-phone)"></span>
+              <div class="col-6 stack-md">
+                <div class="media-card media-card--dark anim-showcase-1">
+                  <div class="media-card__inner media-fallback">
+                    <img
+                      src="./assets/san-pham-ams.jpg"
+                      alt="Giao diện đa thiết bị phần mềm Tuyển sinh đầu cấp AMS"
+                      class="aspect-16-10"
+                    />
+                    <div
+                      class="sheen-overlay anim-sheen-sweep"
+                      aria-hidden="true"
+                    ></div>
                   </div>
-                  <div class="browser-url browser-url--dark">dti.sttech.vn/bao-cao</div>
-                  <div class="label-sm row-wrap" style="gap:6px; color:var(--color-phone)">
+                  <div class="float-badge float-badge--dark float-badge--tl">
                     <span class="live-dot live-dot--success">
                       <span class="live-dot__ring"></span>
                       <span class="live-dot__core"></span>
                     </span>
-                    <span>LIVE</span>
+                    <span>ĐANG MỞ TUYỂN SINH</span>
                   </div>
                 </div>
-
-                <div class="stack-lg" style="padding:var(--space-lg)">
-                  <div class="dti-charts-grid dti-charts-grid--2">
-                    <div class="dti-card dti-card--dark dti-kpi">
-                      <div class="dti-ring-wrap">
-                        <svg viewBox="0 0 64 64" width="56" height="56" style="transform:rotate(-90deg)" aria-hidden="true">
-                          <circle cx="32" cy="32" r="24" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6"></circle>
-                          <circle cx="32" cy="32" r="24" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-dasharray="151" stroke-dashoffset="16" class="anim-dti-ring-1"></circle>
-                        </svg>
-                        <span>94%</span>
-                      </div>
-                      <div>
-                        <div class="label-sm" style="color:var(--color-dark-outline)">Mức độ hoàn thành</div>
-                        <div class="title-md">Khối THPT</div>
-                      </div>
-                    </div>
-
-                    <div class="dti-card dti-card--dark dti-kpi">
-                      <div class="dti-ring-wrap">
-                        <svg viewBox="0 0 64 64" width="56" height="56" style="transform:rotate(-90deg)" aria-hidden="true">
-                          <circle cx="32" cy="32" r="24" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6"></circle>
-                          <circle cx="32" cy="32" r="24" fill="none" stroke="#22C55E" stroke-width="6" stroke-linecap="round" stroke-dasharray="151" stroke-dashoffset="24" class="anim-dti-ring-2"></circle>
-                        </svg>
-                        <span>88%</span>
-                      </div>
-                      <div>
-                        <div class="label-sm" style="color:var(--color-dark-outline)">Đạt chuẩn mức 3</div>
-                        <div class="title-md">Toàn địa bàn</div>
-                      </div>
-                    </div>
+                <div class="metric-strip metric-strip--dark">
+                  <div>
+                    <div class="title-lg tabular-nums">1,248</div>
+                    <div class="metric-strip__label">Hồ sơ nộp</div>
                   </div>
-
-                  <div class="dti-charts-grid dti-charts-grid--2">
-                    <div class="dti-card dti-card--dark">
-                      <div class="flex-between label-sm mb-sm" style="color:var(--color-dark-text-muted)">
-                        <span>Điểm thành phần</span>
-                        <span class="font-mono text-sky">6 tiêu chí</span>
-                      </div>
-                      <div class="dti-bars dti-bars--dark">
-                        <div class="dti-bar anim-bar-1" style="height:56px; background:var(--color-brand)"></div>
-                        <div class="dti-bar anim-bar-2" style="height:64px; background:var(--color-accent-sky)"></div>
-                        <div class="dti-bar anim-bar-3" style="height:48px; background:var(--color-phone)"></div>
-                        <div class="dti-bar anim-bar-4" style="height:64px; background:var(--color-brand)"></div>
-                        <div class="dti-bar anim-bar-5" style="height:40px; background:var(--color-warning-solid)"></div>
-                        <div class="dti-bar anim-bar-6" style="height:56px; background:var(--color-accent-sky)"></div>
-                      </div>
-                    </div>
-
-                    <div class="dti-card dti-card--dark">
-                      <div class="flex-between label-sm mb-sm" style="color:var(--color-dark-text-muted)">
-                        <span>Xu hướng tăng trưởng</span>
-                        <span class="font-mono" style="color:var(--color-phone)">+14.2%</span>
-                      </div>
-                      <svg viewBox="0 0 220 72" width="100%" height="80" aria-hidden="true">
-                        <polyline fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" points="0,60 220,60"></polyline>
-                        <polyline fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1" points="0,35 220,35"></polyline>
-                        <path d="M 8 58 L 52 46 L 96 50 L 140 28 L 184 22 L 212 10" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="anim-dti-line"></path>
-                      </svg>
-                    </div>
+                  <div>
+                    <div class="title-lg tabular-nums text-sky">956</div>
+                    <div class="metric-strip__label">Đã xét duyệt</div>
                   </div>
-
-                  <div class="stack-sm">
-                    <div class="flex-between label-sm" style="color:var(--color-dark-text-muted)">
-                      <span>Đồng bộ dữ liệu liên Phòng / Sở</span>
-                      <span class="font-mono text-sky">Realtime</span>
-                    </div>
-                    <div class="progress-track progress-track--lg">
-                      <div class="progress-fill progress-fill--gradient anim-dti-progress"></div>
-                    </div>
+                  <div>
+                    <div class="title-lg tabular-nums">15 Trường</div>
+                    <div class="metric-strip__label">Liên thông</div>
                   </div>
                 </div>
-              </div>
-
-              <div class="metric-strip metric-strip--dark">
-                <div><div class="title-lg tabular-nums">48</div><div class="metric-strip__label">Đơn vị đã chấm</div></div>
-                <div><div class="title-lg tabular-nums text-sky">69.3</div><div class="metric-strip__label">DTI TB chung</div></div>
-                <div><div class="title-lg">Top 5</div><div class="metric-strip__label">Toàn địa bàn</div></div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 6. EDIS -->
-    <section id="edis" data-group="chuyen-doi-so" class="product-row section-block section-block--md section-block--surface">
-      <div class="container split-row">
-        <div class="col-6 order-lg-1">
-          <div class="media-card anim-showcase-3">
-            <div class="media-card__inner media-fallback--light">
+      <!-- 2. DMS -->
+      <section
+        id="dms"
+        data-group="giao-duc"
+        class="product-row section-block section-block--md section-block--surface"
+      >
+        <div class="container split-row">
+          <div class="split-copy split-copy--lg col-6">
+            <div class="split-copy__label">
+              <span class="icon-box icon-box--sm icon-box--soft"
+                ><span
+                  class="material-symbols-outlined"
+                  style="font-size: 20px"
+                  aria-hidden="true"
+                  >workspace_premium</span
+                ></span
+              >
+              <span class="heading-md">DMS</span>
+              <span class="badge badge--info">Văn bằng chứng chỉ</span>
+            </div>
+            <h2 class="heading-lg">
+              Phần mềm Quản lý
+              <span class="text-brand" style="display: block"
+                >Văn bằng Chứng chỉ</span
+              >
+            </h2>
+            <p class="body-lg text-muted">
+              Hệ thống DMS giúp liên thông dữ liệu đơn vị trực thuộc Phòng
+              GD&amp;ĐT đến Phòng GD&amp;ĐT và trả kết quả cho đơn vị, đảm bảo
+              tính chính xác, minh bạch trong quản lý văn bằng.
+            </p>
+            <ul class="checklist">
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Cấp phát văn bằng, chứng chỉ điện tử có mã QR</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Liên thông dữ liệu từ Trường → Phòng → Sở</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Tra cứu văn bằng trực tuyến cho công dân</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Phòng chống giả mạo bằng chữ ký số</span>
+              </li>
+            </ul>
+            <div class="row-wrap pt-sm">
+              <a href="./lien-he.html?product=DMS" class="btn btn--primary">
+                <span>Xem demo DMS</span>
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 18px"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </a>
+              <a href="./lien-he.html?product=DMS" class="btn btn--outline"
+                >Tư vấn</a
+              >
+            </div>
+          </div>
+
+          <div class="col-6 stack-md">
+            <div class="media-card anim-showcase-2">
+              <div class="media-card__inner media-fallback--light">
+                <img
+                  src="./assets/san-pham-dms.jpg"
+                  alt="Hệ thống Quản lý Văn bằng Chứng chỉ điện tử DMS trên laptop và smartphone"
+                  class="aspect-16-10"
+                />
+                <div
+                  class="sheen-overlay anim-sheen-sweep"
+                  aria-hidden="true"
+                ></div>
+                <div
+                  class="qr-scan-line qr-scan-line--green anim-scan-sweep"
+                  aria-hidden="true"
+                ></div>
+              </div>
+              <div class="float-badge float-badge--bl">
+                <span class="live-dot live-dot--success">
+                  <span class="live-dot__ring"></span>
+                  <span class="live-dot__core"></span>
+                </span>
+                <span>Xác thực QR tức thì</span>
+              </div>
+            </div>
+            <div class="metric-strip">
+              <div>
+                <div class="title-lg tabular-nums">12,480</div>
+                <div class="metric-strip__label">Đã cấp</div>
+              </div>
+              <div>
+                <div class="title-lg tabular-nums text-success">100%</div>
+                <div class="metric-strip__label">Chính xác</div>
+              </div>
+              <div>
+                <div class="title-lg tabular-nums">0</div>
+                <div class="metric-strip__label">Giả mạo</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. TMIS -->
+      <section
+        id="tmis"
+        data-group="giao-duc"
+        class="product-row section-block section-block--md section-block--light"
+      >
+        <div class="container split-row">
+          <div class="col-6 order-lg-1">
+            <div class="tmis-frame anim-showcase-1">
+              <div class="media-card__inner media-fallback--light">
+                <img
+                  src="./assets/san-pham-tmis.jpg"
+                  alt="Hiệu trưởng và giáo viên cùng rà soát phiếu đánh giá chuẩn nghề nghiệp TMIS"
+                  class="aspect-4-3"
+                />
+                <div
+                  class="sheen-overlay anim-sheen-sweep"
+                  aria-hidden="true"
+                ></div>
+              </div>
+              <div class="float-badge float-badge--br text-brand">
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 16px"
+                  aria-hidden="true"
+                  >verified</span
+                >
+                <span>Đánh giá chuẩn nghề nghiệp</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="split-copy split-copy--lg col-6 order-lg-2">
+            <div class="split-copy__label">
+              <span class="icon-box icon-box--sm icon-box--soft"
+                ><span
+                  class="material-symbols-outlined"
+                  style="font-size: 20px"
+                  aria-hidden="true"
+                  >assignment</span
+                ></span
+              >
+              <span class="heading-md">TMIS</span>
+              <span class="badge badge--info">Chuẩn nghề nghiệp</span>
+            </div>
+            <h2 class="heading-lg">
+              Phần mềm Đánh giá
+              <span class="text-brand" style="display: block"
+                >Chuẩn Hiệu trưởng &amp; Giáo viên</span
+              >
+            </h2>
+            <p class="body-lg text-muted">
+              TMIS thực hiện đánh giá chuẩn Hiệu trưởng và chuẩn nghề nghiệp
+              Giáo viên đúng theo Thông tư của Bộ GD&amp;ĐT, giúp các đơn vị
+              thực hiện đúng quy định và tiết kiệm thời gian hành chính.
+            </p>
+            <ul class="checklist">
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Áp dụng đúng Thông tư 14/2018 (TT Hiệu trưởng)</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span
+                  >Đánh giá chuẩn nghề nghiệp GV theo Thông tư 20/2018</span
+                >
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Tổng hợp kết quả tự động, gửi liên Phòng/Sở</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Lưu trữ lịch sử đánh giá nhiều năm</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>In ấn phiếu đánh giá đúng mẫu quy định</span>
+              </li>
+            </ul>
+            <div class="row-wrap pt-sm">
+              <a href="./lien-he.html?product=TMIS" class="btn btn--primary">
+                <span>Xem demo TMIS</span>
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 18px"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </a>
+              <a href="./lien-he.html?product=TMIS" class="btn btn--outline"
+                >Tư vấn</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CBVC -->
+      <section
+        id="cbvc"
+        data-group="nhan-su"
+        class="product-row section-block section-block--md section-block--surface"
+      >
+        <div class="container split-row">
+          <div class="split-copy split-copy--lg col-6">
+            <div class="split-copy__label">
+              <span class="icon-box icon-box--sm icon-box--warning-soft"
+                ><span
+                  class="material-symbols-outlined"
+                  style="font-size: 20px"
+                  aria-hidden="true"
+                  >groups</span
+                ></span
+              >
+              <span class="heading-md">CBVC</span>
+              <span class="badge badge--warning">Hồ sơ cán bộ viên chức</span>
+            </div>
+            <h2 class="heading-lg">
+              Phần mềm Quản lý Hồ sơ
+              <span class="text-brand" style="display: block"
+                >Cán bộ, Công chức, Viên chức</span
+              >
+            </h2>
+            <p class="body-lg text-muted">
+              Hệ thống cung cấp bộ giải pháp hỗ trợ quản lý hồ sơ cán bộ, công
+              chức viên chức và cảnh báo nâng bậc lương đúng hạn — đáp ứng đầy
+              đủ quy định pháp lý hiện hành.
+            </p>
+            <ul class="checklist">
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Lưu trữ hồ sơ cán bộ điện tử đầy đủ, an toàn</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Cảnh báo tự động ngày đến hạn nâng bậc lương</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Đánh giá phân loại cuối năm theo Nghị định 90/2020</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Xuất báo cáo tổng hợp theo mẫu cơ quan quản lý</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Theo dõi quá trình công tác, đào tạo, bồi dưỡng</span>
+              </li>
+            </ul>
+            <div class="row-wrap pt-sm">
+              <a href="./lien-he.html?product=CBVC" class="btn btn--primary">
+                <span>Tư vấn ngay</span>
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 18px"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </a>
+              <a href="./lien-he.html?product=CBVC" class="btn btn--outline"
+                >Xem demo</a
+              >
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div
+              class="sheen-frame anim-showcase-2 media-fallback--light"
+              style="box-shadow: var(--shadow-xl)"
+            >
               <img
-                src="./assets/san-pham-edis.jpg"
-                alt="Minh họa quy trình EDIS số hóa hồ sơ giấy qua tia quét OCR thành thư mục lưu trữ điện tử"
+                src="./assets/san-pham-cbvc.jpg"
+                alt="Không gian quản lý hồ sơ cán bộ viên chức CBVC trong văn phòng hiện đại"
                 class="aspect-4-3"
               />
-              <div class="sheen-overlay anim-sheen-sweep" aria-hidden="true"></div>
+              <div
+                class="sheen-overlay anim-sheen-sweep"
+                aria-hidden="true"
+              ></div>
+              <div
+                class="float-badge float-badge--bl"
+                style="color: var(--color-on-warning-bg)"
+              >
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 16px"
+                  aria-hidden="true"
+                  >notifications_active</span
+                >
+                <span>Cảnh báo nâng bậc lương</span>
+              </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. DTI — Dark Showcase -->
+      <section
+        id="dti"
+        data-group="chuyen-doi-so"
+        class="product-row section-block--light"
+        style="padding-block: var(--space-2xl)"
+      >
+        <div class="container">
+          <div class="product-dark-card">
+            <div class="split-row">
+              <div class="split-copy split-copy--lg col-6">
+                <div class="split-copy__label">
+                  <span
+                    class="material-symbols-outlined text-sky"
+                    style="font-size: 26px"
+                    aria-hidden="true"
+                    >monitoring</span
+                  >
+                  <span class="heading-md">DTI</span>
+                  <span class="badge badge--dark text-sky"
+                    >Đánh giá chuyển đổi số</span
+                  >
+                </div>
+                <h2 class="heading-lg">
+                  Phần mềm Đánh giá
+                  <span class="text-sky" style="display: block"
+                    >Chuyển đổi số trong Giáo dục</span
+                  >
+                </h2>
+                <p class="body-lg" style="color: var(--color-dark-text-muted)">
+                  DTI (Digital Transformation Index) — hệ thống đánh giá mức độ
+                  chuyển đổi số của các cơ sở giáo dục, hỗ trợ cơ quan quản lý
+                  đo lường, phân tích và lập kế hoạch chuyển đổi số phù hợp với
+                  chiến lược quốc gia.
+                </p>
+                <ul class="checklist checklist--dark">
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span
+                      >Bộ tiêu chí đánh giá theo Khung tham chiếu Chuyển đổi số
+                      Bộ GD&amp;ĐT</span
+                    >
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span
+                      >Tự đánh giá trực tuyến, giảm thời lực báo cáo thủ
+                      công</span
+                    >
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span
+                      >Dashboard tổng hợp chỉ số DTI theo Phòng / Sở /
+                      Tỉnh</span
+                    >
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span
+                      >So sánh, xếp hạng các đơn vị trong cùng địa bàn</span
+                    >
+                  </li>
+                  <li>
+                    <span class="material-symbols-outlined" aria-hidden="true"
+                      >check_circle</span
+                    ><span
+                      >Xuất báo cáo DTI theo mẫu chuẩn và theo yêu cầu</span
+                    >
+                  </li>
+                </ul>
+                <div class="row-wrap pt-sm">
+                  <a href="./lien-he.html?product=DTI" class="btn btn--primary">
+                    <span>Xem demo DTI</span>
+                    <span
+                      class="material-symbols-outlined"
+                      style="font-size: 18px"
+                      aria-hidden="true"
+                      >arrow_forward</span
+                    >
+                  </a>
+                  <a
+                    href="./lien-he.html?product=DTI"
+                    class="btn btn--outline-dark"
+                    >Tư vấn triển khai</a
+                  >
+                </div>
+              </div>
+
+              <div class="col-6 stack-md">
+                <div class="browser-card browser-card--dark anim-showcase-2">
+                  <div class="browser-bar browser-bar--dark">
+                    <div class="browser-dots" aria-hidden="true">
+                      <span
+                        class="browser-dot"
+                        style="background: var(--color-error)"
+                      ></span>
+                      <span
+                        class="browser-dot"
+                        style="background: var(--color-warning-solid)"
+                      ></span>
+                      <span
+                        class="browser-dot"
+                        style="background: var(--color-phone)"
+                      ></span>
+                    </div>
+                    <div class="browser-url browser-url--dark">
+                      dti.sttech.vn/bao-cao
+                    </div>
+                    <div
+                      class="label-sm row-wrap"
+                      style="gap: 6px; color: var(--color-phone)"
+                    >
+                      <span class="live-dot live-dot--success">
+                        <span class="live-dot__ring"></span>
+                        <span class="live-dot__core"></span>
+                      </span>
+                      <span>LIVE</span>
+                    </div>
+                  </div>
+
+                  <div class="stack-lg" style="padding: var(--space-lg)">
+                    <div class="dti-charts-grid dti-charts-grid--2">
+                      <div class="dti-card dti-card--dark dti-kpi">
+                        <div class="dti-ring-wrap">
+                          <svg
+                            viewBox="0 0 64 64"
+                            width="56"
+                            height="56"
+                            style="transform: rotate(-90deg)"
+                            aria-hidden="true"
+                          >
+                            <circle
+                              cx="32"
+                              cy="32"
+                              r="24"
+                              fill="none"
+                              stroke="rgba(255,255,255,0.1)"
+                              stroke-width="6"
+                            ></circle>
+                            <circle
+                              cx="32"
+                              cy="32"
+                              r="24"
+                              fill="none"
+                              stroke="#38BDF8"
+                              stroke-width="6"
+                              stroke-linecap="round"
+                              stroke-dasharray="151"
+                              stroke-dashoffset="16"
+                              class="anim-dti-ring-1"
+                            ></circle>
+                          </svg>
+                          <span>94%</span>
+                        </div>
+                        <div>
+                          <div
+                            class="label-sm"
+                            style="color: var(--color-dark-outline)"
+                          >
+                            Mức độ hoàn thành
+                          </div>
+                          <div class="title-md">Khối THPT</div>
+                        </div>
+                      </div>
+
+                      <div class="dti-card dti-card--dark dti-kpi">
+                        <div class="dti-ring-wrap">
+                          <svg
+                            viewBox="0 0 64 64"
+                            width="56"
+                            height="56"
+                            style="transform: rotate(-90deg)"
+                            aria-hidden="true"
+                          >
+                            <circle
+                              cx="32"
+                              cy="32"
+                              r="24"
+                              fill="none"
+                              stroke="rgba(255,255,255,0.1)"
+                              stroke-width="6"
+                            ></circle>
+                            <circle
+                              cx="32"
+                              cy="32"
+                              r="24"
+                              fill="none"
+                              stroke="#22C55E"
+                              stroke-width="6"
+                              stroke-linecap="round"
+                              stroke-dasharray="151"
+                              stroke-dashoffset="24"
+                              class="anim-dti-ring-2"
+                            ></circle>
+                          </svg>
+                          <span>88%</span>
+                        </div>
+                        <div>
+                          <div
+                            class="label-sm"
+                            style="color: var(--color-dark-outline)"
+                          >
+                            Đạt chuẩn mức 3
+                          </div>
+                          <div class="title-md">Toàn địa bàn</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="dti-charts-grid dti-charts-grid--2">
+                      <div class="dti-card dti-card--dark">
+                        <div
+                          class="flex-between label-sm mb-sm"
+                          style="color: var(--color-dark-text-muted)"
+                        >
+                          <span>Điểm thành phần</span>
+                          <span class="font-mono text-sky">6 tiêu chí</span>
+                        </div>
+                        <div class="dti-bars dti-bars--dark">
+                          <div
+                            class="dti-bar anim-bar-1"
+                            style="height: 56px; background: var(--color-brand)"
+                          ></div>
+                          <div
+                            class="dti-bar anim-bar-2"
+                            style="
+                              height: 64px;
+                              background: var(--color-accent-sky);
+                            "
+                          ></div>
+                          <div
+                            class="dti-bar anim-bar-3"
+                            style="height: 48px; background: var(--color-phone)"
+                          ></div>
+                          <div
+                            class="dti-bar anim-bar-4"
+                            style="height: 64px; background: var(--color-brand)"
+                          ></div>
+                          <div
+                            class="dti-bar anim-bar-5"
+                            style="
+                              height: 40px;
+                              background: var(--color-warning-solid);
+                            "
+                          ></div>
+                          <div
+                            class="dti-bar anim-bar-6"
+                            style="
+                              height: 56px;
+                              background: var(--color-accent-sky);
+                            "
+                          ></div>
+                        </div>
+                      </div>
+
+                      <div class="dti-card dti-card--dark">
+                        <div
+                          class="flex-between label-sm mb-sm"
+                          style="color: var(--color-dark-text-muted)"
+                        >
+                          <span>Xu hướng tăng trưởng</span>
+                          <span
+                            class="font-mono"
+                            style="color: var(--color-phone)"
+                            >+14.2%</span
+                          >
+                        </div>
+                        <svg
+                          viewBox="0 0 220 72"
+                          width="100%"
+                          height="80"
+                          aria-hidden="true"
+                        >
+                          <polyline
+                            fill="none"
+                            stroke="rgba(255,255,255,0.08)"
+                            stroke-width="1"
+                            points="0,60 220,60"
+                          ></polyline>
+                          <polyline
+                            fill="none"
+                            stroke="rgba(255,255,255,0.08)"
+                            stroke-width="1"
+                            points="0,35 220,35"
+                          ></polyline>
+                          <path
+                            d="M 8 58 L 52 46 L 96 50 L 140 28 L 184 22 L 212 10"
+                            fill="none"
+                            stroke="#38BDF8"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            class="anim-dti-line"
+                          ></path>
+                        </svg>
+                      </div>
+                    </div>
+
+                    <div class="stack-sm">
+                      <div
+                        class="flex-between label-sm"
+                        style="color: var(--color-dark-text-muted)"
+                      >
+                        <span>Đồng bộ dữ liệu liên Phòng / Sở</span>
+                        <span class="font-mono text-sky">Realtime</span>
+                      </div>
+                      <div class="progress-track progress-track--lg">
+                        <div
+                          class="progress-fill progress-fill--gradient anim-dti-progress"
+                        ></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="metric-strip metric-strip--dark">
+                  <div>
+                    <div class="title-lg tabular-nums">48</div>
+                    <div class="metric-strip__label">Đơn vị đã chấm</div>
+                  </div>
+                  <div>
+                    <div class="title-lg tabular-nums text-sky">69.3</div>
+                    <div class="metric-strip__label">DTI TB chung</div>
+                  </div>
+                  <div>
+                    <div class="title-lg">Top 5</div>
+                    <div class="metric-strip__label">Toàn địa bàn</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. EDIS -->
+      <section
+        id="edis"
+        data-group="chuyen-doi-so"
+        class="product-row section-block section-block--md section-block--surface"
+      >
+        <div class="container split-row">
+          <div class="col-6 order-lg-1">
+            <div class="media-card anim-showcase-3">
+              <div class="media-card__inner media-fallback--light">
+                <img
+                  src="./assets/san-pham-edis.jpg"
+                  alt="Minh họa quy trình EDIS số hóa hồ sơ giấy qua tia quét OCR thành thư mục lưu trữ điện tử"
+                  class="aspect-4-3"
+                />
+                <div
+                  class="sheen-overlay anim-sheen-sweep"
+                  aria-hidden="true"
+                ></div>
+              </div>
+              <div class="float-badge float-badge--tl text-brand">
+                <span class="live-dot live-dot--brand">
+                  <span class="live-dot__ring"></span>
+                  <span class="live-dot__core"></span>
+                </span>
+                <span>Số hóa hồ sơ, nhận dạng chữ OCR</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="split-copy split-copy--lg col-6 order-lg-2">
+            <div class="split-copy__label">
+              <span class="icon-box icon-box--sm icon-box--soft"
+                ><span
+                  class="material-symbols-outlined"
+                  style="font-size: 20px"
+                  aria-hidden="true"
+                  >inventory_2</span
+                ></span
+              >
+              <span class="heading-md">EDIS</span>
+              <span class="badge badge--info">Số hóa hồ sơ lưu trữ</span>
+            </div>
+            <h2 class="heading-lg">
+              Phần mềm Quản lý &amp; Số Hóa
+              <span class="text-brand" style="display: block"
+                >Hồ Sơ Lưu Trữ EDIS</span
+              >
+            </h2>
+            <p class="body-lg text-muted">
+              EDIS (Electronic Document &amp; Information System) — hệ thống
+              quản lý và số hóa hồ sơ lưu trữ toàn diện, giúp cơ quan nhà nước
+              và tổ chức giáo dục chuyển đổi tài liệu vật lý sang định dạng số.
+            </p>
+            <ul class="checklist">
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span
+                  >Số hóa hàng loạt tài liệu giấy bằng scanner tích hợp</span
+                >
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>OCR nhận dạng văn bản, tìm kiếm toàn văn chính xác</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span>Phân loại hồ sơ theo danh mục, thời hạn bảo quản</span>
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span
+                  >Phân quyền truy cập chi tiết theo vai trò và cấp độ</span
+                >
+              </li>
+              <li>
+                <span class="material-symbols-outlined" aria-hidden="true"
+                  >check_circle</span
+                ><span
+                  >Tích hợp chữ ký số, đảm bảo tính pháp lý tài liệu điện
+                  tử</span
+                >
+              </li>
+            </ul>
+            <div class="row-wrap pt-sm">
+              <a href="./lien-he.html?product=EDIS" class="btn btn--primary">
+                <span>Xem demo EDIS</span>
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 18px"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </a>
+              <a href="./lien-he.html?product=EDIS" class="btn btn--outline"
+                >Tư vấn</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. EBook / LMS / RMS -->
+      <section
+        id="ebook-lms"
+        data-group="hoc-tap-so"
+        class="product-row section-block section-block--md section-block--light"
+      >
+        <div class="container container--narrow">
+          <div class="text-center">
+            <span class="badge badge--outline badge--upper">
+              <span
+                class="material-symbols-outlined text-brand"
+                style="font-size: 16px"
+                aria-hidden="true"
+                >menu_book</span
+              >
+              <span>Học tập &amp; Lưu trữ</span>
+            </span>
+            <h2 class="heading-lg mt-md">
+              Thêm sản phẩm <span class="text-brand">học tập số</span>
+            </h2>
+          </div>
+
+          <div id="learning-carousel" class="carousel-card anim-showcase-3">
+            <div class="carousel-viewport media-fallback--light">
+              <div class="learning-slide is-active">
+                <img
+                  src="./assets/san-pham-lms.jpg"
+                  alt="Hệ thống E-Learning LMS với học liệu số chuẩn SCORM"
+                />
+              </div>
+              <div class="learning-slide">
+                <img
+                  src="./assets/san-pham-ebook.jpg"
+                  alt="Thư viện phân cấp số EBook trên máy tính bảng và laptop"
+                />
+              </div>
+              <div class="learning-slide">
+                <img
+                  src="./assets/san-pham-rms.jpg"
+                  alt="Hệ thống lưu trữ và quản trị tài liệu RMS tích hợp OCR"
+                />
+              </div>
+              <div
+                class="sheen-overlay anim-sheen-sweep"
+                style="z-index: 3"
+                aria-hidden="true"
+              ></div>
+            </div>
+
             <div class="float-badge float-badge--tl text-brand">
               <span class="live-dot live-dot--brand">
                 <span class="live-dot__ring"></span>
                 <span class="live-dot__core"></span>
               </span>
-              <span>Số hóa hồ sơ, nhận dạng chữ OCR</span>
+              <span
+                id="learning-carousel-badge"
+                style="transition: opacity 150ms ease"
+                >Học liệu số chuẩn SCORM</span
+              >
+            </div>
+
+            <div class="carousel-tabs">
+              <button
+                type="button"
+                class="learning-tab is-active"
+                data-slide="0"
+                data-label="Học liệu số chuẩn SCORM"
+                data-card="lms"
+                aria-pressed="true"
+              >
+                LMS · Chuẩn SCORM
+              </button>
+              <button
+                type="button"
+                class="learning-tab"
+                data-slide="1"
+                data-label="Thư viện sách số EBook"
+                data-card="ebook"
+                aria-pressed="false"
+              >
+                EBook · Thư viện số
+              </button>
+              <button
+                type="button"
+                class="learning-tab"
+                data-slide="2"
+                data-label="Số hóa &amp; Lưu trữ RMS"
+                data-card="rms"
+                aria-pressed="false"
+              >
+                RMS · Lưu trữ OCR
+              </button>
             </div>
           </div>
-        </div>
 
-        <div class="split-copy split-copy--lg col-6 order-lg-2">
-          <div class="split-copy__label">
-            <span class="icon-box icon-box--sm icon-box--soft"><span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">inventory_2</span></span>
-            <span class="heading-md">EDIS</span>
-            <span class="badge badge--info">Số hóa hồ sơ lưu trữ</span>
-          </div>
-          <h2 class="heading-lg">
-            Phần mềm Quản lý &amp; Số Hóa <span class="text-brand" style="display:block">Hồ Sơ Lưu Trữ EDIS</span>
-          </h2>
-          <p class="body-lg text-muted">
-            EDIS (Electronic Document &amp; Information System) — hệ thống quản lý và số hóa hồ sơ lưu trữ toàn diện, giúp cơ quan nhà nước và tổ chức giáo dục chuyển đổi tài liệu vật lý sang định dạng số.
-          </p>
-          <ul class="checklist">
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Số hóa hàng loạt tài liệu giấy bằng scanner tích hợp</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>OCR nhận dạng văn bản, tìm kiếm toàn văn chính xác</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Phân loại hồ sơ theo danh mục, thời hạn bảo quản</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Phân quyền truy cập chi tiết theo vai trò và cấp độ</span></li>
-            <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Tích hợp chữ ký số, đảm bảo tính pháp lý tài liệu điện tử</span></li>
-          </ul>
-          <div class="row-wrap pt-sm">
-            <a href="./lien-he.html?product=EDIS" class="btn btn--primary">
-              <span>Xem demo EDIS</span>
-              <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_forward</span>
-            </a>
-            <a href="./lien-he.html?product=EDIS" class="btn btn--outline">Tư vấn</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. EBook / LMS / RMS -->
-    <section id="ebook-lms" data-group="hoc-tap-so" class="product-row section-block section-block--md section-block--light">
-      <div class="container container--narrow">
-        <div class="text-center">
-          <span class="badge badge--outline badge--upper">
-            <span class="material-symbols-outlined text-brand" style="font-size:16px" aria-hidden="true">menu_book</span>
-            <span>Học tập &amp; Lưu trữ</span>
-          </span>
-          <h2 class="heading-lg mt-md">Thêm sản phẩm <span class="text-brand">học tập số</span></h2>
-        </div>
-
-        <div id="learning-carousel" class="carousel-card anim-showcase-3">
-          <div class="carousel-viewport media-fallback--light">
-            <div class="learning-slide is-active">
-              <img
-                src="./assets/san-pham-lms.jpg"
-                alt="Hệ thống E-Learning LMS với học liệu số chuẩn SCORM"
-              />
-            </div>
-            <div class="learning-slide">
-              <img
-                src="./assets/san-pham-ebook.jpg"
-                alt="Thư viện phân cấp số EBook trên máy tính bảng và laptop"
-              />
-            </div>
-            <div class="learning-slide">
-              <img
-                src="./assets/san-pham-rms.jpg"
-                alt="Hệ thống lưu trữ và quản trị tài liệu RMS tích hợp OCR"
-              />
-            </div>
-            <div class="sheen-overlay anim-sheen-sweep" style="z-index:3" aria-hidden="true"></div>
-          </div>
-
-          <div class="float-badge float-badge--tl text-brand">
-            <span class="live-dot live-dot--brand">
-              <span class="live-dot__ring"></span>
-              <span class="live-dot__core"></span>
-            </span>
-            <span id="learning-carousel-badge" style="transition:opacity 150ms ease">Học liệu số chuẩn SCORM</span>
-          </div>
-
-          <div class="carousel-tabs">
-            <button type="button" class="learning-tab is-active" data-slide="0" data-label="Học liệu số chuẩn SCORM" data-card="lms" aria-pressed="true">LMS · Chuẩn SCORM</button>
-            <button type="button" class="learning-tab" data-slide="1" data-label="Thư viện sách số EBook" data-card="ebook" aria-pressed="false">EBook · Thư viện số</button>
-            <button type="button" class="learning-tab" data-slide="2" data-label="Số hóa &amp; Lưu trữ RMS" data-card="rms" aria-pressed="false">RMS · Lưu trữ OCR</button>
-          </div>
-        </div>
-
-        <div class="learning-cards-grid">
-          <div class="learning-card" data-learning-card="ebook">
-            <div>
-              <div class="row-wrap">
-                <span class="icon-box icon-box--md icon-box--soft"><span class="material-symbols-outlined" style="font-size:22px" aria-hidden="true">auto_stories</span></span>
-                <div>
-                  <h3 class="title-lg font-display">EBook</h3>
-                  <p class="label-sm" style="color:var(--color-outline)">Thư viện phân cấp số</p>
+          <div class="learning-cards-grid">
+            <div class="learning-card" data-learning-card="ebook">
+              <div>
+                <div class="row-wrap">
+                  <span class="icon-box icon-box--md icon-box--soft"
+                    ><span
+                      class="material-symbols-outlined"
+                      style="font-size: 22px"
+                      aria-hidden="true"
+                      >auto_stories</span
+                    ></span
+                  >
+                  <div>
+                    <h3 class="title-lg font-display">EBook</h3>
+                    <p class="label-sm" style="color: var(--color-outline)">
+                      Thư viện phân cấp số
+                    </p>
+                  </div>
                 </div>
+                <p class="body-md text-muted mt-md">
+                  Quản lý kho sách số, học sinh và giáo viên mượn trả trực
+                  tuyến, thống kê lượt đọc theo khối lớp.
+                </p>
               </div>
-              <p class="body-md text-muted mt-md">Quản lý kho sách số, học sinh và giáo viên mượn trả trực tuyến, thống kê lượt đọc theo khối lớp.</p>
+              <a
+                href="./lien-he.html?product=EBook"
+                class="btn btn--soft btn--rect btn--full mt-lg"
+                >Khám phá ngay</a
+              >
             </div>
-            <a href="./lien-he.html?product=EBook" class="btn btn--soft btn--rect btn--full mt-lg">Khám phá ngay</a>
-          </div>
 
-          <div class="learning-card is-active" data-learning-card="lms">
-            <div>
-              <div class="row-wrap">
-                <span class="icon-box icon-box--md icon-box--soft"><span class="material-symbols-outlined" style="font-size:22px" aria-hidden="true">cast_for_education</span></span>
-                <div>
-                  <h3 class="title-lg font-display">LMS</h3>
-                  <p class="label-sm" style="color:var(--color-outline)">Hệ thống E-Learning</p>
+            <div class="learning-card is-active" data-learning-card="lms">
+              <div>
+                <div class="row-wrap">
+                  <span class="icon-box icon-box--md icon-box--soft"
+                    ><span
+                      class="material-symbols-outlined"
+                      style="font-size: 22px"
+                      aria-hidden="true"
+                      >cast_for_education</span
+                    ></span
+                  >
+                  <div>
+                    <h3 class="title-lg font-display">LMS</h3>
+                    <p class="label-sm" style="color: var(--color-outline)">
+                      Hệ thống E-Learning
+                    </p>
+                  </div>
                 </div>
+                <p class="body-md text-muted mt-md">
+                  Hỗ trợ giảng dạy từ xa, bài giảng video chuẩn SCORM, kiểm tra
+                  đánh giá tự động và theo dõi tiến độ.
+                </p>
               </div>
-              <p class="body-md text-muted mt-md">Hỗ trợ giảng dạy từ xa, bài giảng video chuẩn SCORM, kiểm tra đánh giá tự động và theo dõi tiến độ.</p>
-            </div>
-            <a href="./lien-he.html?product=LMS" class="btn btn--soft btn--rect btn--full mt-lg">Trải nghiệm</a>
-          </div>
-        </div>
-
-        <div class="learning-card mt-xl" data-learning-card="rms">
-          <div class="row-wrap">
-            <span class="icon-box icon-box--md icon-box--error-soft"><span class="material-symbols-outlined" style="font-size:22px" aria-hidden="true">folder_managed</span></span>
-            <div>
-              <div class="label-sm" style="color:var(--color-outline)">RMS — Lưu Trữ &amp; Quản Trị</div>
-              <h3 class="heading-md">Số hóa tệp tài liệu biên chế tối đa</h3>
+              <a
+                href="./lien-he.html?product=LMS"
+                class="btn btn--soft btn--rect btn--full mt-lg"
+                >Trải nghiệm</a
+              >
             </div>
           </div>
-          <p class="body-md text-muted mt-md">Phân quyền, tra cứu toàn văn tốc độ cao. Giảm thiểu khối lượng giấy cùng chiếm diện tích, giúp số hóa nhanh chóng với bộ công cụ OCR thông minh tích hợp.</p>
-          <a href="./lien-he.html?product=RMS" class="btn btn--primary btn--rect btn--full mt-lg">Nhận tư vấn ngay</a>
-        </div>
-      </div>
-    </section>
 
-    <!-- 8. Consultation Strip & EMS -->
-    <section id="ems" data-group="he-thong-khac" class="product-row section-block section-block--md section-block--surface section-block--no-border">
-      <div class="container container--narrow stack-xl">
-        <div class="consult-strip">
-          <div class="row-wrap">
-            <span class="icon-box icon-box--soft"><span class="material-symbols-outlined" aria-hidden="true">headset_mic</span></span>
-            <div>
-              <h2 class="title-lg">Tư vấn chọn sản phẩm phù hợp?</h2>
-              <p class="body-md text-muted">Gọi cho chúng tôi ngay: <strong class="text-link">028 7300 6868</strong> — miễn phí tư vấn.</p>
+          <div class="learning-card mt-xl" data-learning-card="rms">
+            <div class="row-wrap">
+              <span class="icon-box icon-box--md icon-box--error-soft"
+                ><span
+                  class="material-symbols-outlined"
+                  style="font-size: 22px"
+                  aria-hidden="true"
+                  >folder_managed</span
+                ></span
+              >
+              <div>
+                <div class="label-sm" style="color: var(--color-outline)">
+                  RMS — Lưu Trữ &amp; Quản Trị
+                </div>
+                <h3 class="heading-md">Số hóa tệp tài liệu biên chế tối đa</h3>
+              </div>
             </div>
+            <p class="body-md text-muted mt-md">
+              Phân quyền, tra cứu toàn văn tốc độ cao. Giảm thiểu khối lượng
+              giấy cùng chiếm diện tích, giúp số hóa nhanh chóng với bộ công cụ
+              OCR thông minh tích hợp.
+            </p>
+            <a
+              href="./lien-he.html?product=RMS"
+              class="btn btn--primary btn--rect btn--full mt-lg"
+              >Nhận tư vấn ngay</a
+            >
           </div>
-          <a href="./lien-he.html" class="btn btn--primary btn--rect">Liên hệ ngay</a>
         </div>
+      </section>
 
-        <div class="text-center" style="padding-top:var(--space-xl)">
-          <span class="badge badge--outline badge--upper">Phần mềm mới</span>
-          <h2 class="heading-md mt-md">Các hệ thống ứng dụng khác</h2>
+      <!-- 8. Consultation Strip & EMS -->
+      <section
+        id="ems"
+        data-group="he-thong-khac"
+        class="product-row section-block section-block--md section-block--surface section-block--no-border"
+      >
+        <div class="container container--narrow stack-xl">
+          <div class="consult-strip">
+            <div class="row-wrap">
+              <span class="icon-box icon-box--soft"
+                ><span class="material-symbols-outlined" aria-hidden="true"
+                  >headset_mic</span
+                ></span
+              >
+              <div>
+                <h2 class="title-lg">Tư vấn chọn sản phẩm phù hợp?</h2>
+                <p class="body-md text-muted">
+                  Gọi cho chúng tôi ngay:
+                  <strong class="text-link">028 7300 6868</strong> — miễn phí tư
+                  vấn.
+                </p>
+              </div>
+            </div>
+            <a href="./lien-he.html" class="btn btn--primary btn--rect"
+              >Liên hệ ngay</a
+            >
+          </div>
 
-          <div class="ems-card">
-            <div class="row-wrap" style="justify-content:center">
-              <span class="icon-box icon-box--soft"><span class="material-symbols-outlined" style="font-size:22px" aria-hidden="true">settings</span></span>
-              <span class="badge badge--success">
-                <span class="live-dot live-dot--success">
-                  <span class="live-dot__ring"></span>
-                  <span class="live-dot__core"></span>
+          <div class="text-center" style="padding-top: var(--space-xl)">
+            <span class="badge badge--outline badge--upper">Phần mềm mới</span>
+            <h2 class="heading-md mt-md">Các hệ thống ứng dụng khác</h2>
+
+            <div class="ems-card">
+              <div class="row-wrap" style="justify-content: center">
+                <span class="icon-box icon-box--soft"
+                  ><span
+                    class="material-symbols-outlined"
+                    style="font-size: 22px"
+                    aria-hidden="true"
+                    >settings</span
+                  ></span
+                >
+                <span class="badge badge--success">
+                  <span class="live-dot live-dot--success">
+                    <span class="live-dot__ring"></span>
+                    <span class="live-dot__core"></span>
+                  </span>
+                  <span>SSO Ready</span>
                 </span>
-                <span>SSO Ready</span>
-              </span>
+              </div>
+              <h3 class="title-lg font-display mt-md">EMS</h3>
+              <p class="body-md text-muted mt-xs">
+                Giải pháp phần mềm phân loại &amp; tích hợp SSO theo chuẩn Giáo
+                dục.
+              </p>
+              <a href="./lien-he.html?product=EMS" class="inline-link mt-md">
+                <span>Tìm hiểu thêm</span>
+                <span
+                  class="material-symbols-outlined"
+                  style="font-size: 16px"
+                  aria-hidden="true"
+                  >arrow_forward</span
+                >
+              </a>
             </div>
-            <h3 class="title-lg font-display mt-md">EMS</h3>
-            <p class="body-md text-muted mt-xs">Giải pháp phần mềm phân loại &amp; tích hợp SSO theo chuẩn Giáo dục.</p>
-            <a href="./lien-he.html?product=EMS" class="inline-link mt-md">
-              <span>Tìm hiểu thêm</span>
-              <span class="material-symbols-outlined" style="font-size:16px" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="./index.html" class="footer-brand__link">
+              <span class="brand-logo-box brand-logo-box--sm">
+                <img
+                  src="./assets/logo-sttech.png"
+                  alt=""
+                  class="brand-logo"
+                  width="337"
+                  height="409"
+                />
+                <span class="brand-logo-text">STTech</span>
+              </span>
+              <span class="footer-brand__name"
+                >Công ty Cổ phần Đầu tư Công nghệ ST</span
+              >
             </a>
+            <p class="footer-brand__desc">
+              Chuyên phát triển hệ sinh thái phần mềm quản lý giáo dục, nhân sự
+              và chuyển đổi số cho Sở/Phòng GD&amp;ĐT, trường học và cơ quan Nhà
+              nước trên toàn quốc.
+            </p>
+            <div class="footer-cert">
+              <span class="material-symbols-outlined" aria-hidden="true"
+                >verified_user</span
+              >
+              <span>Đạt chuẩn Thông tư Bộ GD&amp;ĐT &amp; An toàn dữ liệu</span>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Điều hướng nhanh</h2>
+            <ul class="footer-links">
+              <li><a href="./san-pham.html">Sản phẩm</a></li>
+              <li><a href="./hoat-dong.html">Hoạt động &amp; Tin tức</a></li>
+              <li><a href="./hoat-dong.html#tuyen-dung">Tuyển dụng</a></li>
+              <li>
+                <a href="./chinh-sach.html">Chính sách &amp; Điều khoản</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Thông tin liên hệ</h2>
+            <ul class="footer-contact">
+              <li>
+                <span
+                  class="material-symbols-outlined text-sky"
+                  aria-hidden="true"
+                  >location_on</span
+                >
+                <span
+                  >Khu Công nghệ phần mềm ĐHQG TP.HCM, P. Linh Trung, TP. Thủ
+                  Đức, TP. Hồ Chí Minh</span
+                >
+              </li>
+              <li>
+                <span
+                  class="material-symbols-outlined"
+                  style="color: var(--color-success-bg)"
+                  aria-hidden="true"
+                  >call</span
+                >
+                <span><strong>Hotline:</strong> 028 7300 6868</span>
+              </li>
+              <li>
+                <span
+                  class="material-symbols-outlined text-sky"
+                  aria-hidden="true"
+                  >mail</span
+                >
+                <span>contact@sttech.vn</span>
+              </li>
+              <li>
+                <span
+                  class="material-symbols-outlined text-sky"
+                  aria-hidden="true"
+                  >forum</span
+                >
+                <span><strong>Zalo OA:</strong> STTech Hỗ trợ Giáo dục</span>
+              </li>
+            </ul>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="./index.html" class="footer-brand__link">
-            <span class="brand-logo-box brand-logo-box--sm">
-              <img src="./assets/logo-sttech.png" alt="" class="brand-logo" width="337" height="409" />
-              <span class="brand-logo-text">STTech</span>
-            </span>
-            <span class="footer-brand__name">Công ty Cổ phần Đầu tư Công nghệ ST</span>
-          </a>
-          <p class="footer-brand__desc">Chuyên phát triển hệ sinh thái phần mềm quản lý giáo dục, nhân sự và chuyển đổi số cho Sở/Phòng GD&amp;ĐT, trường học và cơ quan Nhà nước trên toàn quốc.</p>
-          <div class="footer-cert">
-            <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
-            <span>Đạt chuẩn Thông tư Bộ GD&amp;ĐT &amp; An toàn dữ liệu</span>
-          </div>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">Điều hướng nhanh</h2>
-          <ul class="footer-links">
-            <li><a href="./san-pham.html">Sản phẩm</a></li>
-            <li><a href="./hoat-dong.html">Hoạt động &amp; Tin tức</a></li>
-            <li><a href="./hoat-dong.html#tuyen-dung">Tuyển dụng</a></li>
-            <li><a href="./chinh-sach.html">Chính sách &amp; Điều khoản</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h2 class="footer-heading">Thông tin liên hệ</h2>
-          <ul class="footer-contact">
-            <li>
-              <span class="material-symbols-outlined text-sky" aria-hidden="true">location_on</span>
-              <span>Khu Công nghệ phần mềm ĐHQG TP.HCM, P. Linh Trung, TP. Thủ Đức, TP. Hồ Chí Minh</span>
-            </li>
-            <li>
-              <span class="material-symbols-outlined" style="color:var(--color-success-bg)" aria-hidden="true">call</span>
-              <span><strong>Hotline:</strong> 028 7300 6868</span>
-            </li>
-            <li>
-              <span class="material-symbols-outlined text-sky" aria-hidden="true">mail</span>
-              <span>contact@sttech.vn</span>
-            </li>
-            <li>
-              <span class="material-symbols-outlined text-sky" aria-hidden="true">forum</span>
-              <span><strong>Zalo OA:</strong> STTech Hỗ trợ Giáo dục</span>
-            </li>
-          </ul>
+        <div class="footer-bottom">
+          <p>
+            © 2026 Công ty Cổ phần Đầu tư Công nghệ ST (STTech). Bảo lưu mọi
+            quyền.
+          </p>
         </div>
       </div>
+    </footer>
 
-      <div class="footer-bottom">
-        <p>© 2026 Công ty Cổ phần Đầu tư Công nghệ ST (STTech). Bảo lưu mọi quyền.</p>
+    <!-- Floating Quick Actions -->
+    <div class="floating-stack">
+      <div class="floating-buttons">
+        <a
+          href="./lien-he.html"
+          class="fab fab--brand"
+          title="Tư vấn miễn phí"
+          aria-label="Tư vấn miễn phí"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true"
+            >support_agent</span
+          >
+        </a>
+        <a
+          href="tel:+842873006868"
+          class="fab fab--phone"
+          title="Gọi tư vấn miễn phí 028 7300 6868"
+          aria-label="Gọi tư vấn miễn phí 028 7300 6868"
+        >
+          <span class="material-symbols-outlined" aria-hidden="true">call</span>
+        </a>
+        <a
+          href="./lien-he.html"
+          class="fab fab--zalo"
+          title="Nhắn Zalo OA STTech Hỗ trợ Giáo dục"
+          aria-label="Nhắn Zalo OA STTech Hỗ trợ Giáo dục"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 2C6.48 2 2 6.03 2 11c0 2.74 1.38 5.2 3.55 6.85L4.5 21.5l4.02-1.85C9.62 19.88 10.79 20 12 20c5.52 0 10-4.03 10-9s-4.48-9-10-9zm4.25 11.75h-5.5a.75.75 0 0 1-.6-1.2l3.82-5.05H10.5a.75.75 0 0 1 0-1.5h5a.75.75 0 0 1 .6 1.2l-3.82 5.05h3.97a.75.75 0 0 1 0 1.5z"
+            />
+          </svg>
+        </a>
       </div>
     </div>
-  </footer>
 
-  <!-- Floating Quick Actions -->
-  <div class="floating-stack">
-    <div class="floating-buttons">
-      <a href="./lien-he.html" class="fab fab--brand" title="Tư vấn miễn phí" aria-label="Tư vấn miễn phí">
-        <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
-      </a>
-      <a href="tel:+842873006868" class="fab fab--phone" title="Gọi tư vấn miễn phí 028 7300 6868" aria-label="Gọi tư vấn miễn phí 028 7300 6868">
-        <span class="material-symbols-outlined" aria-hidden="true">call</span>
-      </a>
-      <a href="./lien-he.html" class="fab fab--zalo" title="Nhắn Zalo OA STTech Hỗ trợ Giáo dục" aria-label="Nhắn Zalo OA STTech Hỗ trợ Giáo dục">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.03 2 11c0 2.74 1.38 5.2 3.55 6.85L4.5 21.5l4.02-1.85C9.62 19.88 10.79 20 12 20c5.52 0 10-4.03 10-9s-4.48-9-10-9zm4.25 11.75h-5.5a.75.75 0 0 1-.6-1.2l3.82-5.05H10.5a.75.75 0 0 1 0-1.5h5a.75.75 0 0 1 .6 1.2l-3.82 5.05h3.97a.75.75 0 0 1 0 1.5z"/></svg>
-      </a>
-    </div>
-  </div>
-
-  <!-- Mobile Drawer -->
-  <div id="mobile-drawer" class="drawer-backdrop" hidden>
-    <div class="drawer-panel">
-      <div class="drawer-header">
-        <span class="title-lg">Menu STTech</span>
-        <button type="button" id="mobile-close-btn" class="drawer-close-btn" aria-label="Đóng menu">
-          <span class="material-symbols-outlined" style="font-size:20px" aria-hidden="true">close</span>
-        </button>
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="drawer-backdrop" hidden>
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <span class="title-lg">Menu STTech</span>
+          <button
+            type="button"
+            id="mobile-close-btn"
+            class="drawer-close-btn"
+            aria-label="Đóng menu"
+          >
+            <span
+              class="material-symbols-outlined"
+              style="font-size: 20px"
+              aria-hidden="true"
+              >close</span
+            >
+          </button>
+        </div>
+        <nav class="drawer-nav" aria-label="Điều hướng di động">
+          <a href="./index.html" class="drawer-link">Trang chủ</a>
+          <a
+            href="./san-pham.html"
+            aria-current="page"
+            class="drawer-link is-active"
+            >Sản phẩm</a
+          >
+          <a href="./hoat-dong.html" class="drawer-link"
+            >Hoạt động &amp; Tin tức</a
+          >
+          <a href="./lien-he.html" class="drawer-link">Liên hệ</a>
+          <a href="./chinh-sach.html" class="drawer-link">Chính sách</a>
+        </nav>
+        <div class="drawer-cta">
+          <a href="./lien-he.html" class="btn btn--primary btn--full"
+            >Tư vấn miễn phí</a
+          >
+        </div>
       </div>
-      <nav class="drawer-nav" aria-label="Điều hướng di động">
-        <a href="./index.html" class="drawer-link">Trang chủ</a>
-        <a href="./san-pham.html" aria-current="page" class="drawer-link is-active">Sản phẩm</a>
-        <a href="./hoat-dong.html" class="drawer-link">Hoạt động &amp; Tin tức</a>
-        <a href="./lien-he.html" class="drawer-link">Liên hệ</a>
-        <a href="./chinh-sach.html" class="drawer-link">Chính sách</a>
-      </nav>
-      <div class="drawer-cta">
-        <a href="./lien-he.html" class="btn btn--primary btn--full">Tư vấn miễn phí</a>
-      </div>
     </div>
-  </div>
 
-  <script src="./js/data.js" defer></script>
-  <script src="./js/common.js" defer></script>
-  <script src="./js/products.js" defer></script>
-</body>
+    <script src="./js/data.js" defer></script>
+    <script src="./js/common.js" defer></script>
+    <script src="./js/products.js" defer></script>
+  </body>
 </html>
